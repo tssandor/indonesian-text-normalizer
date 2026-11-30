@@ -4,7 +4,7 @@ language:
   - id
   - en
 task_categories:
-  - text2text-generation
+  - text-generation
 pretty_name: Indonesian Texting Normalization & Ambiguous Shorthand Benchmark
 tags:
   - indonesian

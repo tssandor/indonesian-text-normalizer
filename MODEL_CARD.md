@@ -1,7 +1,7 @@
 ---
 license: apache-2.0
 library_name: transformers
-pipeline_tag: text2text-generation
+pipeline_tag: text-generation
 base_model: google/mt5-small
 datasets:
 - tssandor/indonesian-text-normalizer-bench
@@ -25,7 +25,7 @@ model-index:
 - name: indonesian-text-normalizer
   results:
   - task:
-      type: text2text-generation
+      type: text-generation
       name: Indonesian Texting Normalization (Holdout)
     dataset:
       name: tssandor/indonesian-text-normalizer-bench
@@ -48,7 +48,7 @@ model-index:
       type: error_rate
       value: 0.0
   - task:
-      type: text2text-generation
+      type: text-generation
       name: STIF-Indonesia Informal-to-Formal Normalization
     dataset:
       name: haryoa/stif-indonesia
