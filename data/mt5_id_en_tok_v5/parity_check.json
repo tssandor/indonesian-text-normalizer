@@ -1,0 +1,22 @@
+{
+  "base_model": "google/mt5-small",
+  "pruned_params_m": 69.23,
+  "vocab_size": 24576,
+  "probes": [
+    {
+      "text": "Besok saya tidak bisa datang karena sedang hujan deras di jalan",
+      "same_token_len": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "text": "Total pembayaran Rp 150.000 sudah ditransfer ke rekening BCA hari ini",
+      "same_token_len": true,
+      "max_abs_diff": 0.0
+    },
+    {
+      "text": "Please send the updated invoice before 5 PM today.",
+      "same_token_len": true,
+      "max_abs_diff": 0.0
+    }
+  ]
+}

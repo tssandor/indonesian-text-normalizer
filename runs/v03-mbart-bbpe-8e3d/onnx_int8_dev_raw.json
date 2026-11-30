@@ -1,0 +1,541 @@
+{
+  "model_dir": "runs/v03-mbart-bbpe-8e3d/onnx_int8",
+  "eval_dir": "data/eval",
+  "guarded": false,
+  "guard_fallbacks_total": 0,
+  "bypassed_calls_total": 0,
+  "onnx_size_mib": 78.29,
+  "onnx_size_mb": 82.09,
+  "threads": 4,
+  "n_evaluated_calls": 987,
+  "n_generated_calls": 987,
+  "generated_decoding_steps_total": 20433,
+  "latency_short_5_30w_gen_only": {
+    "n_calls": 971,
+    "p50_ms": 13.2,
+    "mean_ms": 14.1,
+    "p95_ms": 23.6,
+    "n_distinct_sources": 666,
+    "excludes_bypassed_calls": true
+  },
+  "latency_short_5_30w_e2e": {
+    "n_calls": 971,
+    "p50_ms": 13.4,
+    "mean_ms": 14.3,
+    "p95_ms": 23.8,
+    "n_distinct_sources": 666,
+    "includes_bypassed_calls": 0
+  },
+  "ms_per_generated_step": 0.682,
+  "ms_per_output_utf8_byte_generated": 0.189,
+  "slices": {
+    "test_ambiguous_shorthand": {
+      "overall": {
+        "n": 224,
+        "chrf": 85.52,
+        "bleu": 69.77,
+        "word_acc": 90.26,
+        "exact_match": 34.38,
+        "disambiguation": {
+          "disambiguation_acc_pct": 86.61,
+          "correct": 194,
+          "total": 224
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 98.75,
+          "entity_preservation_verbatim_pct": 85.0,
+          "entities_preserved": 79,
+          "entities_preserved_verbatim": 68,
+          "entities_total": 80,
+          "unexpected_entities_added": 2
+        }
+      },
+      "norm": {
+        "n": 112,
+        "chrf": 92.27,
+        "bleu": 81.02,
+        "word_acc": 95.21,
+        "exact_match": 51.79,
+        "disambiguation": {
+          "disambiguation_acc_pct": 86.61,
+          "correct": 97,
+          "total": 112
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 95.0,
+          "entities_preserved": 40,
+          "entities_preserved_verbatim": 38,
+          "entities_total": 40,
+          "unexpected_entities_added": 0
+        }
+      },
+      "formal": {
+        "n": 112,
+        "chrf": 79.23,
+        "bleu": 58.7,
+        "word_acc": 85.38,
+        "exact_match": 16.96,
+        "disambiguation": {
+          "disambiguation_acc_pct": 86.61,
+          "correct": 97,
+          "total": 112
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 97.5,
+          "entity_preservation_verbatim_pct": 75.0,
+          "entities_preserved": 39,
+          "entities_preserved_verbatim": 30,
+          "entities_total": 40,
+          "unexpected_entities_added": 2
+        }
+      }
+    },
+    "test_fidelity_and_identity": {
+      "overall": {
+        "n": 200,
+        "chrf": 92.66,
+        "bleu": 87.71,
+        "word_acc": 94.58,
+        "exact_match": 63.5,
+        "entity_fidelity": {
+          "entity_preservation_pct": 96.96,
+          "entity_preservation_verbatim_pct": 94.93,
+          "entities_preserved": 287,
+          "entities_preserved_verbatim": 281,
+          "entities_total": 296,
+          "unexpected_entities_added": 8,
+          "sample_failures": [
+            {
+              "idx": "5",
+              "entity": "finance@merahjaya.co.id",
+              "source": "kirim invoice INV-2026-0842 ke email finance@merahjaya.co.id ya kak",
+              "pred": "Kirimkan invoice INV-2026-0842 ke email keuangan@merahjaya.co.id ya, Kak"
+            },
+            {
+              "idx": "37",
+              "entity": "Hendrawan",
+              "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+              "pred": "Besok saya akan menjemput Pak Hendra di Terminal 3 Soekarno-Hatta gate 4 jam 11.20"
+            },
+            {
+              "idx": "45",
+              "entity": "https://portal.asuransi-ku.id/claim/88231",
+              "source": "cek status klaim d https://portal.asuransi-ku.id/claim/88231 pake email dika.pratama@gmail.com",
+              "pred": "Silakan periksa status klaim di https://portal.uransi-ku.id/claim/88231 menggunakan email dika.pratama@gmail.com"
+            },
+            {
+              "idx": "60",
+              "entity": "Rp 65.500",
+              "source": "saldo gopay sy kepotong 2x masing2 Rp 65.500 pas transaksi #SHP-30192",
+              "pred": "Saldo gopay saya terpotong 2x masing-masing Rp 65.500.00 saat transaksi #SHP-30192."
+            },
+            {
+              "idx": "62",
+              "entity": "+62 813-4400-7711",
+              "source": "kontak darurat: Bu Kartini (+62 813-4400-7711) atau email kartini.w@yahoo.co.id",
+              "pred": "Kontak darurat: Bu Kartini (+62 813-440-7711) atau email kartini.w@yahoo.co.id"
+            },
+            {
+              "idx": "82",
+              "entity": "hr@startupmerah.id",
+              "source": "kirim CV dalam format PDF ke hr@startupmerah.id dgn subjek DEV-2026-JKT",
+              "pred": "Kirimkan CV dalam format PDF ke hari@startupmerah.id dengan subjek DEV-2026-JKT"
+            },
+            {
+              "idx": "83",
+              "entity": "hr@startupmerah.id",
+              "source": "kirim CV dalam format PDF ke hr@startupmerah.id dgn subjek DEV-2026-JKT",
+              "pred": "Kirimkan CV dalam format PDF ke hari@startupmerah.id dengan subjek DEV-2026-JKT"
+            },
+            {
+              "idx": "94",
+              "entity": "Rp 28.000",
+              "source": "paket katering 35 box x Rp 28.000 = Rp 980.000 diantar jam 11.30 k Gedung Cyber 2",
+              "pred": "Paketnya katering 35 box x Rp 28.00 = Rp 980.000 diantar jam 11.30 ke Gedung Cyber 2"
+            },
+            {
+              "idx": "95",
+              "entity": "Rp 28.000",
+              "source": "paket katering 35 box x Rp 28.000 = Rp 980.000 diantar jam 11.30 k Gedung Cyber 2",
+              "pred": "Paketnya masih tersedia 35 box x Rp 28.00 = Rp 980.000 diantar jam 11.30 ke Gedung Cyber 2."
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "5",
+              "entity": "finance@merahjaya.co.id",
+              "source": "kirim invoice INV-2026-0842 ke email finance@merahjaya.co.id ya kak",
+              "pred": "Kirimkan invoice INV-2026-0842 ke email keuangan@merahjaya.co.id ya, Kak"
+            },
+            {
+              "idx": "22",
+              "entity": "@batik.solo_official",
+              "source": "cek katalog lengkap d www.batiknusantara.id atau dm @batik.solo_official",
+              "pred": "Cek katalog lengkap dan www.batiknusantara.id atau dm @batik.solo_official."
+            },
+            {
+              "idx": "23",
+              "entity": "@batik.solo_official",
+              "source": "cek katalog lengkap d www.batiknusantara.id atau dm @batik.solo_official",
+              "pred": "Cek katalog lengkap dan www.batiknusantara.id atau dm @batik.solo_official."
+            },
+            {
+              "idx": "36",
+              "entity": "Hendrawan",
+              "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+              "pred": "Besok saya jemput pak hendrawan di Terminal 3 Soekarno-Hatta gate 4 jam 11.20"
+            },
+            {
+              "idx": "37",
+              "entity": "Hendrawan",
+              "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+              "pred": "Besok saya akan menjemput Pak Hendra di Terminal 3 Soekarno-Hatta gate 4 jam 11.20"
+            },
+            {
+              "idx": "45",
+              "entity": "https://portal.asuransi-ku.id/claim/88231",
+              "source": "cek status klaim d https://portal.asuransi-ku.id/claim/88231 pake email dika.pratama@gmail.com",
+              "pred": "Silakan periksa status klaim di https://portal.uransi-ku.id/claim/88231 menggunakan email dika.pratama@gmail.com"
+            },
+            {
+              "idx": "52",
+              "entity": "@nina_legal",
+              "source": "dokumen legal udah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal",
+              "pred": "Dokumen legal udah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal."
+            },
+            {
+              "idx": "53",
+              "entity": "@nina_legal",
+              "source": "dokumen legal udah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal",
+              "pred": "Dokumen legal sudah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal."
+            },
+            {
+              "idx": "60",
+              "entity": "Rp 65.500",
+              "source": "saldo gopay sy kepotong 2x masing2 Rp 65.500 pas transaksi #SHP-30192",
+              "pred": "Saldo gopay saya terpotong 2x masing-masing Rp 65.500.00 saat transaksi #SHP-30192."
+            },
+            {
+              "idx": "62",
+              "entity": "+62 813-4400-7711",
+              "source": "kontak darurat: Bu Kartini (+62 813-4400-7711) atau email kartini.w@yahoo.co.id",
+              "pred": "Kontak darurat: Bu Kartini (+62 813-440-7711) atau email kartini.w@yahoo.co.id"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 8.0,
+          "false_edit_word_pct": 0.55,
+          "edited_sentences": 8,
+          "total_sentences": 100
+        }
+      },
+      "norm": {
+        "n": 100,
+        "chrf": 96.23,
+        "bleu": 92.47,
+        "word_acc": 97.46,
+        "exact_match": 73.0,
+        "entity_fidelity": {
+          "entity_preservation_pct": 97.3,
+          "entity_preservation_verbatim_pct": 95.27,
+          "entities_preserved": 144,
+          "entities_preserved_verbatim": 141,
+          "entities_total": 148,
+          "unexpected_entities_added": 4,
+          "sample_failures": [
+            {
+              "idx": "30",
+              "entity": "Rp 65.500",
+              "source": "saldo gopay sy kepotong 2x masing2 Rp 65.500 pas transaksi #SHP-30192",
+              "pred": "Saldo gopay saya terpotong 2x masing-masing Rp 65.500.00 saat transaksi #SHP-30192."
+            },
+            {
+              "idx": "31",
+              "entity": "+62 813-4400-7711",
+              "source": "kontak darurat: Bu Kartini (+62 813-4400-7711) atau email kartini.w@yahoo.co.id",
+              "pred": "Kontak darurat: Bu Kartini (+62 813-440-7711) atau email kartini.w@yahoo.co.id"
+            },
+            {
+              "idx": "41",
+              "entity": "hr@startupmerah.id",
+              "source": "kirim CV dalam format PDF ke hr@startupmerah.id dgn subjek DEV-2026-JKT",
+              "pred": "Kirimkan CV dalam format PDF ke hari@startupmerah.id dengan subjek DEV-2026-JKT"
+            },
+            {
+              "idx": "47",
+              "entity": "Rp 28.000",
+              "source": "paket katering 35 box x Rp 28.000 = Rp 980.000 diantar jam 11.30 k Gedung Cyber 2",
+              "pred": "Paketnya katering 35 box x Rp 28.00 = Rp 980.000 diantar jam 11.30 ke Gedung Cyber 2"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "11",
+              "entity": "@batik.solo_official",
+              "source": "cek katalog lengkap d www.batiknusantara.id atau dm @batik.solo_official",
+              "pred": "Cek katalog lengkap dan www.batiknusantara.id atau dm @batik.solo_official."
+            },
+            {
+              "idx": "18",
+              "entity": "Hendrawan",
+              "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+              "pred": "Besok saya jemput pak hendrawan di Terminal 3 Soekarno-Hatta gate 4 jam 11.20"
+            },
+            {
+              "idx": "26",
+              "entity": "@nina_legal",
+              "source": "dokumen legal udah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal",
+              "pred": "Dokumen legal udah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal."
+            },
+            {
+              "idx": "30",
+              "entity": "Rp 65.500",
+              "source": "saldo gopay sy kepotong 2x masing2 Rp 65.500 pas transaksi #SHP-30192",
+              "pred": "Saldo gopay saya terpotong 2x masing-masing Rp 65.500.00 saat transaksi #SHP-30192."
+            },
+            {
+              "idx": "31",
+              "entity": "+62 813-4400-7711",
+              "source": "kontak darurat: Bu Kartini (+62 813-4400-7711) atau email kartini.w@yahoo.co.id",
+              "pred": "Kontak darurat: Bu Kartini (+62 813-440-7711) atau email kartini.w@yahoo.co.id"
+            },
+            {
+              "idx": "41",
+              "entity": "hr@startupmerah.id",
+              "source": "kirim CV dalam format PDF ke hr@startupmerah.id dgn subjek DEV-2026-JKT",
+              "pred": "Kirimkan CV dalam format PDF ke hari@startupmerah.id dengan subjek DEV-2026-JKT"
+            },
+            {
+              "idx": "47",
+              "entity": "Rp 28.000",
+              "source": "paket katering 35 box x Rp 28.000 = Rp 980.000 diantar jam 11.30 k Gedung Cyber 2",
+              "pred": "Paketnya katering 35 box x Rp 28.00 = Rp 980.000 diantar jam 11.30 ke Gedung Cyber 2"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 8.0,
+          "false_edit_word_pct": 0.44,
+          "edited_sentences": 4,
+          "total_sentences": 50
+        }
+      },
+      "formal": {
+        "n": 100,
+        "chrf": 89.23,
+        "bleu": 82.99,
+        "word_acc": 91.75,
+        "exact_match": 54.0,
+        "entity_fidelity": {
+          "entity_preservation_pct": 96.62,
+          "entity_preservation_verbatim_pct": 94.59,
+          "entities_preserved": 143,
+          "entities_preserved_verbatim": 140,
+          "entities_total": 148,
+          "unexpected_entities_added": 4,
+          "sample_failures": [
+            {
+              "idx": "2",
+              "entity": "finance@merahjaya.co.id",
+              "source": "kirim invoice INV-2026-0842 ke email finance@merahjaya.co.id ya kak",
+              "pred": "Kirimkan invoice INV-2026-0842 ke email keuangan@merahjaya.co.id ya, Kak"
+            },
+            {
+              "idx": "18",
+              "entity": "Hendrawan",
+              "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+              "pred": "Besok saya akan menjemput Pak Hendra di Terminal 3 Soekarno-Hatta gate 4 jam 11.20"
+            },
+            {
+              "idx": "22",
+              "entity": "https://portal.asuransi-ku.id/claim/88231",
+              "source": "cek status klaim d https://portal.asuransi-ku.id/claim/88231 pake email dika.pratama@gmail.com",
+              "pred": "Silakan periksa status klaim di https://portal.uransi-ku.id/claim/88231 menggunakan email dika.pratama@gmail.com"
+            },
+            {
+              "idx": "41",
+              "entity": "hr@startupmerah.id",
+              "source": "kirim CV dalam format PDF ke hr@startupmerah.id dgn subjek DEV-2026-JKT",
+              "pred": "Kirimkan CV dalam format PDF ke hari@startupmerah.id dengan subjek DEV-2026-JKT"
+            },
+            {
+              "idx": "47",
+              "entity": "Rp 28.000",
+              "source": "paket katering 35 box x Rp 28.000 = Rp 980.000 diantar jam 11.30 k Gedung Cyber 2",
+              "pred": "Paketnya masih tersedia 35 box x Rp 28.00 = Rp 980.000 diantar jam 11.30 ke Gedung Cyber 2."
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "2",
+              "entity": "finance@merahjaya.co.id",
+              "source": "kirim invoice INV-2026-0842 ke email finance@merahjaya.co.id ya kak",
+              "pred": "Kirimkan invoice INV-2026-0842 ke email keuangan@merahjaya.co.id ya, Kak"
+            },
+            {
+              "idx": "11",
+              "entity": "@batik.solo_official",
+              "source": "cek katalog lengkap d www.batiknusantara.id atau dm @batik.solo_official",
+              "pred": "Cek katalog lengkap dan www.batiknusantara.id atau dm @batik.solo_official."
+            },
+            {
+              "idx": "18",
+              "entity": "Hendrawan",
+              "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+              "pred": "Besok saya akan menjemput Pak Hendra di Terminal 3 Soekarno-Hatta gate 4 jam 11.20"
+            },
+            {
+              "idx": "22",
+              "entity": "https://portal.asuransi-ku.id/claim/88231",
+              "source": "cek status klaim d https://portal.asuransi-ku.id/claim/88231 pake email dika.pratama@gmail.com",
+              "pred": "Silakan periksa status klaim di https://portal.uransi-ku.id/claim/88231 menggunakan email dika.pratama@gmail.com"
+            },
+            {
+              "idx": "26",
+              "entity": "@nina_legal",
+              "source": "dokumen legal udah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal",
+              "pred": "Dokumen legal sudah diupload ke https://drive.google.com/file/d/1aBcDeFgHiJ/view ya @nina_legal."
+            },
+            {
+              "idx": "31",
+              "entity": "kartini.w@yahoo.co.id",
+              "source": "kontak darurat: Bu Kartini (+62 813-4400-7711) atau email kartini.w@yahoo.co.id",
+              "pred": "Silakan kontak darurat: Bu Kartini (+62 813-4400-7711) atau email kartini.w@yahoo.co.id."
+            },
+            {
+              "idx": "41",
+              "entity": "hr@startupmerah.id",
+              "source": "kirim CV dalam format PDF ke hr@startupmerah.id dgn subjek DEV-2026-JKT",
+              "pred": "Kirimkan CV dalam format PDF ke hari@startupmerah.id dengan subjek DEV-2026-JKT"
+            },
+            {
+              "idx": "47",
+              "entity": "Rp 28.000",
+              "source": "paket katering 35 box x Rp 28.000 = Rp 980.000 diantar jam 11.30 k Gedung Cyber 2",
+              "pred": "Paketnya masih tersedia 35 box x Rp 28.00 = Rp 980.000 diantar jam 11.30 ke Gedung Cyber 2."
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 8.0,
+          "false_edit_word_pct": 0.66,
+          "edited_sentences": 4,
+          "total_sentences": 50
+        }
+      }
+    },
+    "test_stif_real": {
+      "n": 363,
+      "chrf": 70.24,
+      "bleu": 43.91,
+      "word_acc": 76.15,
+      "exact_match": 1.93,
+      "entity_fidelity_auto": {
+        "entity_preservation_pct": 85.71,
+        "entity_preservation_verbatim_pct": 85.71,
+        "entities_preserved": 6,
+        "entities_preserved_verbatim": 6,
+        "entities_total": 7,
+        "unexpected_entities_added": 6
+      },
+      "detokenized": {
+        "n": 363,
+        "chrf": 70.39,
+        "bleu": 45.03,
+        "word_acc": 76.86,
+        "exact_match": 4.13,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 85.71,
+          "entity_preservation_verbatim_pct": 85.71,
+          "entities_preserved": 6,
+          "entities_preserved_verbatim": 6,
+          "entities_total": 7,
+          "unexpected_entities_added": 6
+        },
+        "bootstrap_vs_baseline": {
+          "n_boot": 5000,
+          "chrf": {
+            "delta": -2.31,
+            "ci_low": -3.25,
+            "ci_high": -1.31,
+            "bootstrap_win_rate": 0.0,
+            "p_model_gt_base": 0.0
+          },
+          "bleu": {
+            "delta": -2.53,
+            "ci_low": -4.24,
+            "ci_high": -0.75,
+            "bootstrap_win_rate": 0.0016,
+            "p_model_gt_base": 0.0016
+          },
+          "chrf_ci_nopunct": {
+            "delta": -1.29,
+            "ci_low": -2.23,
+            "ci_high": -0.33,
+            "bootstrap_win_rate": 0.0056,
+            "p_model_gt_base": 0.0056
+          }
+        }
+      }
+    },
+    "test_whatsapp_jaksel": {
+      "overall": {
+        "n": 200,
+        "chrf": 71.01,
+        "bleu": 51.84,
+        "word_acc": 77.48,
+        "exact_match": 13.5,
+        "english_preservation": {
+          "english_preservation_pct": 97.01,
+          "kept": 130,
+          "total": 134
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 98.21,
+          "entity_preservation_verbatim_pct": 85.71,
+          "entities_preserved": 55,
+          "entities_preserved_verbatim": 48,
+          "entities_total": 56,
+          "unexpected_entities_added": 2
+        }
+      },
+      "norm": {
+        "n": 100,
+        "chrf": 87.7,
+        "bleu": 70.11,
+        "word_acc": 90.79,
+        "exact_match": 27.0,
+        "english_preservation": {
+          "english_preservation_pct": 97.01,
+          "kept": 130,
+          "total": 134
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 28,
+          "entities_preserved_verbatim": 28,
+          "entities_total": 28,
+          "unexpected_entities_added": 1
+        }
+      },
+      "formal": {
+        "n": 100,
+        "chrf": 56.47,
+        "bleu": 32.03,
+        "word_acc": 64.89,
+        "exact_match": 0.0,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 96.43,
+          "entity_preservation_verbatim_pct": 71.43,
+          "entities_preserved": 27,
+          "entities_preserved_verbatim": 20,
+          "entities_total": 28,
+          "unexpected_entities_added": 1
+        }
+      }
+    }
+  }
+}

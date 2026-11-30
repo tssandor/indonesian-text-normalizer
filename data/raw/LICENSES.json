@@ -1,0 +1,61 @@
+{
+  "sources": [
+    {
+      "name": "haryoa/stif-indonesia",
+      "url": "https://github.com/haryoa/stif-indonesia",
+      "license": "MIT",
+      "splits": {
+        "train": 1922,
+        "dev": 214,
+        "test": 363
+      },
+      "frozen_test_sha256": "c58746881753524dc2712a829fe46cc03811fbf12c842d90bab2f9d0ca3d5e8d"
+    },
+    {
+      "name": "haryoa/indo-collex",
+      "url": "https://github.com/haryoa/indo-collex",
+      "license": "MIT",
+      "dict_pairs": 2623,
+      "morph_rows": 2125,
+      "transformation_counts": {
+        "sound-alter": 626,
+        "disemvoweling": 418,
+        "affixation": 332,
+        "space-dash": 288,
+        "shorten": 228,
+        "acronym": 190,
+        "rev": 43
+      }
+    },
+    {
+      "name": "HuggingFaceFW/fineweb-2 (ind_Latn)",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-2",
+      "license": "ODC-By-1.0",
+      "notes": "Database license ODC-By 1.0 (subject to Common Crawl Terms of Use and underlying content rights per ODC-By §2.4). Passages used for training/distillation only and not redistributed."
+    },
+    {
+      "name": "HuggingFaceFW/fineweb-edu (sample-10BT)",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+      "license": "ODC-By-1.0",
+      "notes": "Database license ODC-By 1.0 (subject to Common Crawl Terms of Use and underlying content rights per ODC-By §2.4). Clean English identity examples only; not redistributed."
+    },
+    {
+      "name": "Qwen/Qwen3-32B-AWQ and Qwen/Qwen3-32B-FP8",
+      "url": "https://huggingface.co/Qwen/Qwen3-32B",
+      "license": "Apache-2.0",
+      "notes": "Open-weight synthetic triplet teacher (8,994 AWQ triplets in pilot_v2+full, 4,234 FP8 triplets in boost_v2; filtered for zero eval/trigram overlap in v5)."
+    },
+    {
+      "name": "google/byt5-small",
+      "url": "https://huggingface.co/google/byt5-small",
+      "license": "Apache-2.0",
+      "notes": "Pretrained byte-level backbone used for STIF reverse back-translation and v02 teacher distillation."
+    },
+    {
+      "name": "google/mt5-small",
+      "url": "https://huggingface.co/google/mt5-small",
+      "license": "Apache-2.0",
+      "notes": "Pretrained multilingual seq2seq backbone pruned to 24,576 Indonesian+English+ASCII+256-byte tokens for the flagship ONNX model."
+    }
+  ]
+}

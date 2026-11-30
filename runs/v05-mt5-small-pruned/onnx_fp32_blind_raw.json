@@ -1,0 +1,469 @@
+{
+  "model_dir": "runs/v05-mt5-small-pruned/onnx",
+  "eval_dir": "data/eval_blind",
+  "guarded": false,
+  "guard_fallbacks_total": 0,
+  "bypassed_calls_total": 0,
+  "onnx_size_mib": 492.74,
+  "onnx_size_mb": 516.68,
+  "threads": 4,
+  "n_evaluated_calls": 460,
+  "n_generated_calls": 460,
+  "generated_decoding_steps_total": 10177,
+  "latency_short_5_30w_gen_only": {
+    "n_calls": 442,
+    "p50_ms": 41.8,
+    "mean_ms": 43.6,
+    "p95_ms": 60.6,
+    "n_distinct_sources": 221,
+    "excludes_bypassed_calls": true
+  },
+  "latency_short_5_30w_e2e": {
+    "n_calls": 442,
+    "p50_ms": 42.0,
+    "mean_ms": 43.8,
+    "p95_ms": 60.8,
+    "n_distinct_sources": 221,
+    "includes_bypassed_calls": 0
+  },
+  "ms_per_generated_step": 2.172,
+  "ms_per_output_utf8_byte_generated": 0.644,
+  "slices": {
+    "blind_ambiguous": {
+      "overall": {
+        "n": 190,
+        "chrf": 87.5,
+        "bleu": 71.47,
+        "word_acc": 91.2,
+        "exact_match": 15.26,
+        "disambiguation": {
+          "disambiguation_acc_pct": 92.11,
+          "correct": 175,
+          "total": 190
+        }
+      },
+      "norm": {
+        "n": 95,
+        "chrf": 93.25,
+        "bleu": 80.79,
+        "word_acc": 96.0,
+        "exact_match": 25.26,
+        "disambiguation": {
+          "disambiguation_acc_pct": 92.63,
+          "correct": 88,
+          "total": 95
+        }
+      },
+      "formal": {
+        "n": 95,
+        "chrf": 82.01,
+        "bleu": 61.99,
+        "word_acc": 86.49,
+        "exact_match": 5.26,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.58,
+          "correct": 87,
+          "total": 95
+        }
+      }
+    },
+    "blind_fidelity_and_identity": {
+      "overall": {
+        "n": 140,
+        "chrf": 93.58,
+        "bleu": 89.79,
+        "word_acc": 95.26,
+        "exact_match": 65.71,
+        "entity_fidelity": {
+          "entity_preservation_pct": 93.81,
+          "entity_preservation_verbatim_pct": 93.81,
+          "entities_preserved": 182,
+          "entities_preserved_verbatim": 182,
+          "entities_total": 194,
+          "unexpected_entities_added": 8,
+          "sample_failures": [
+            {
+              "idx": "24",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Cek perbedaan link https://example.id/A?x=1 sama https://example.id/A?x=1 ya kak"
+            },
+            {
+              "idx": "25",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Periksa perbedaan link https://example.id/A?x=1 dengan https://example.id/A?x=1 ya, Kak"
+            },
+            {
+              "idx": "44",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "44",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "44",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "45",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "45",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "45",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "46",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            },
+            {
+              "idx": "46",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "24",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Cek perbedaan link https://example.id/A?x=1 sama https://example.id/A?x=1 ya kak"
+            },
+            {
+              "idx": "25",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Periksa perbedaan link https://example.id/A?x=1 dengan https://example.id/A?x=1 ya, Kak"
+            },
+            {
+              "idx": "44",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "44",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "44",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "45",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "45",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "45",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "46",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            },
+            {
+              "idx": "46",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 12.86,
+          "false_edit_word_pct": 1.85,
+          "edited_sentences": 9,
+          "total_sentences": 70
+        }
+      },
+      "norm": {
+        "n": 70,
+        "chrf": 96.37,
+        "bleu": 93.04,
+        "word_acc": 97.24,
+        "exact_match": 71.43,
+        "entity_fidelity": {
+          "entity_preservation_pct": 93.81,
+          "entity_preservation_verbatim_pct": 93.81,
+          "entities_preserved": 91,
+          "entities_preserved_verbatim": 91,
+          "entities_total": 97,
+          "unexpected_entities_added": 4,
+          "sample_failures": [
+            {
+              "idx": "12",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Cek perbedaan link https://example.id/A?x=1 sama https://example.id/A?x=1 ya kak"
+            },
+            {
+              "idx": "22",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "12",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Cek perbedaan link https://example.id/A?x=1 sama https://example.id/A?x=1 ya kak"
+            },
+            {
+              "idx": "22",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai jam 21.00"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 14.29,
+          "false_edit_word_pct": 1.85,
+          "edited_sentences": 5,
+          "total_sentences": 35
+        }
+      },
+      "formal": {
+        "n": 70,
+        "chrf": 90.89,
+        "bleu": 86.47,
+        "word_acc": 93.3,
+        "exact_match": 60.0,
+        "entity_fidelity": {
+          "entity_preservation_pct": 93.81,
+          "entity_preservation_verbatim_pct": 93.81,
+          "entities_preserved": 91,
+          "entities_preserved_verbatim": 91,
+          "entities_total": 97,
+          "unexpected_entities_added": 4,
+          "sample_failures": [
+            {
+              "idx": "12",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Periksa perbedaan link https://example.id/A?x=1 dengan https://example.id/A?x=1 ya, Kak"
+            },
+            {
+              "idx": "22",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai pukul 21.00"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai pukul 21.00"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "12",
+              "entity": "https://example.id/Ａ?x=①",
+              "source": "cek perbedaan link https://example.id/Ａ?x=① sm https://example.id/A?x=1 ya kak",
+              "pred": "Periksa perbedaan link https://example.id/A?x=1 dengan https://example.id/A?x=1 ya, Kak"
+            },
+            {
+              "idx": "22",
+              "entity": "45 m²",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "½",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "22",
+              "entity": "Studio™",
+              "source": "luas apartemennya 45 m² diskon ½ harga utk tipe Studio™ lantai 12",
+              "pred": "Luas apartemennya 45 m2 diskon 1⁄2 harga untuk tipe StudioTM lantai 12"
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai pukul 21.00"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb saja khusus hari ini sampai pukul 21.00"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 11.43,
+          "false_edit_word_pct": 1.85,
+          "edited_sentences": 4,
+          "total_sentences": 35
+        }
+      }
+    },
+    "blind_whatsapp_jaksel": {
+      "overall": {
+        "n": 130,
+        "chrf": 78.81,
+        "bleu": 63.85,
+        "word_acc": 82.45,
+        "exact_match": 19.23,
+        "english_preservation": {
+          "english_preservation_pct": 93.67,
+          "kept": 74,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 70.0,
+          "entities_preserved": 20,
+          "entities_preserved_verbatim": 14,
+          "entities_total": 20,
+          "unexpected_entities_added": 0
+        }
+      },
+      "norm": {
+        "n": 65,
+        "chrf": 91.09,
+        "bleu": 79.61,
+        "word_acc": 92.78,
+        "exact_match": 33.85,
+        "english_preservation": {
+          "english_preservation_pct": 93.67,
+          "kept": 74,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 10,
+          "entities_preserved_verbatim": 10,
+          "entities_total": 10,
+          "unexpected_entities_added": 0
+        }
+      },
+      "formal": {
+        "n": 65,
+        "chrf": 67.8,
+        "bleu": 47.98,
+        "word_acc": 72.56,
+        "exact_match": 4.62,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 40.0,
+          "entities_preserved": 10,
+          "entities_preserved_verbatim": 4,
+          "entities_total": 10,
+          "unexpected_entities_added": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,305 @@
+{
+  "model_dir": "runs/v02-byt5-small/onnx_int8",
+  "eval_dir": "data/eval",
+  "guarded": false,
+  "guard_fallbacks_total": 0,
+  "bypassed_calls_total": 0,
+  "onnx_size_mib": 666.85,
+  "onnx_size_mb": 699.24,
+  "threads": 4,
+  "n_evaluated_calls": 987,
+  "n_generated_calls": 987,
+  "generated_decoding_steps_total": 75770,
+  "latency_short_5_30w_gen_only": {
+    "n_calls": 971,
+    "p50_ms": 173.6,
+    "mean_ms": 188.4,
+    "p95_ms": 331.0,
+    "n_distinct_sources": 666,
+    "excludes_bypassed_calls": true
+  },
+  "latency_short_5_30w_e2e": {
+    "n_calls": 971,
+    "p50_ms": 176.9,
+    "mean_ms": 191.9,
+    "p95_ms": 337.0,
+    "n_distinct_sources": 666,
+    "includes_bypassed_calls": 0
+  },
+  "ms_per_generated_step": 2.44,
+  "ms_per_output_utf8_byte_generated": 2.472,
+  "slices": {
+    "test_ambiguous_shorthand": {
+      "overall": {
+        "n": 224,
+        "chrf": 89.45,
+        "bleu": 78.4,
+        "word_acc": 93.27,
+        "exact_match": 48.21,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.52,
+          "correct": 205,
+          "total": 224
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 96.25,
+          "entity_preservation_verbatim_pct": 80.0,
+          "entities_preserved": 77,
+          "entities_preserved_verbatim": 64,
+          "entities_total": 80,
+          "unexpected_entities_added": 3
+        }
+      },
+      "norm": {
+        "n": 112,
+        "chrf": 93.29,
+        "bleu": 85.13,
+        "word_acc": 96.21,
+        "exact_match": 65.18,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.96,
+          "correct": 103,
+          "total": 112
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 95.0,
+          "entities_preserved": 40,
+          "entities_preserved_verbatim": 38,
+          "entities_total": 40,
+          "unexpected_entities_added": 0
+        }
+      },
+      "formal": {
+        "n": 112,
+        "chrf": 85.87,
+        "bleu": 71.77,
+        "word_acc": 90.37,
+        "exact_match": 31.25,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.07,
+          "correct": 102,
+          "total": 112
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 92.5,
+          "entity_preservation_verbatim_pct": 65.0,
+          "entities_preserved": 37,
+          "entities_preserved_verbatim": 26,
+          "entities_total": 40,
+          "unexpected_entities_added": 3
+        }
+      }
+    },
+    "test_fidelity_and_identity": {
+      "overall": {
+        "n": 200,
+        "chrf": 94.31,
+        "bleu": 90.16,
+        "word_acc": 95.75,
+        "exact_match": 69.0,
+        "entity_fidelity": {
+          "entity_preservation_pct": 99.66,
+          "entity_preservation_verbatim_pct": 99.66,
+          "entities_preserved": 295,
+          "entities_preserved_verbatim": 295,
+          "entities_total": 296,
+          "unexpected_entities_added": 0,
+          "sample_failures": [
+            {
+              "idx": "17",
+              "entity": "09:00",
+              "source": "bsk rapat mulai jam 09:00 WITA d ruang rapat lantai 7 Gedung Menara Astra",
+              "pred": "Besok rapat dimulai pukul 09.00 WITA di ruang rapat lantai 7 Gedung Menara Astra"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "17",
+              "entity": "09:00",
+              "source": "bsk rapat mulai jam 09:00 WITA d ruang rapat lantai 7 Gedung Menara Astra",
+              "pred": "Besok rapat dimulai pukul 09.00 WITA di ruang rapat lantai 7 Gedung Menara Astra"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 0.0,
+          "false_edit_word_pct": 0.0,
+          "edited_sentences": 0,
+          "total_sentences": 100
+        }
+      },
+      "norm": {
+        "n": 100,
+        "chrf": 96.87,
+        "bleu": 93.52,
+        "word_acc": 97.55,
+        "exact_match": 78.0,
+        "entity_fidelity": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 148,
+          "entities_preserved_verbatim": 148,
+          "entities_total": 148,
+          "unexpected_entities_added": 0,
+          "sample_failures": [],
+          "sample_verbatim_failures": []
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 0.0,
+          "false_edit_word_pct": 0.0,
+          "edited_sentences": 0,
+          "total_sentences": 50
+        }
+      },
+      "formal": {
+        "n": 100,
+        "chrf": 91.85,
+        "bleu": 86.82,
+        "word_acc": 93.99,
+        "exact_match": 60.0,
+        "entity_fidelity": {
+          "entity_preservation_pct": 99.32,
+          "entity_preservation_verbatim_pct": 99.32,
+          "entities_preserved": 147,
+          "entities_preserved_verbatim": 147,
+          "entities_total": 148,
+          "unexpected_entities_added": 0,
+          "sample_failures": [
+            {
+              "idx": "8",
+              "entity": "09:00",
+              "source": "bsk rapat mulai jam 09:00 WITA d ruang rapat lantai 7 Gedung Menara Astra",
+              "pred": "Besok rapat dimulai pukul 09.00 WITA di ruang rapat lantai 7 Gedung Menara Astra"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "8",
+              "entity": "09:00",
+              "source": "bsk rapat mulai jam 09:00 WITA d ruang rapat lantai 7 Gedung Menara Astra",
+              "pred": "Besok rapat dimulai pukul 09.00 WITA di ruang rapat lantai 7 Gedung Menara Astra"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 0.0,
+          "false_edit_word_pct": 0.0,
+          "edited_sentences": 0,
+          "total_sentences": 50
+        }
+      }
+    },
+    "test_stif_real": {
+      "n": 363,
+      "chrf": 73.47,
+      "bleu": 47.86,
+      "word_acc": 79.21,
+      "exact_match": 1.93,
+      "entity_fidelity_auto": {
+        "entity_preservation_pct": 85.71,
+        "entity_preservation_verbatim_pct": 85.71,
+        "entities_preserved": 6,
+        "entities_preserved_verbatim": 6,
+        "entities_total": 7,
+        "unexpected_entities_added": 1
+      },
+      "detokenized": {
+        "n": 363,
+        "chrf": 73.77,
+        "bleu": 49.42,
+        "word_acc": 80.41,
+        "exact_match": 5.51,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 85.71,
+          "entity_preservation_verbatim_pct": 85.71,
+          "entities_preserved": 6,
+          "entities_preserved_verbatim": 6,
+          "entities_total": 7,
+          "unexpected_entities_added": 1
+        },
+        "bootstrap_vs_baseline": {
+          "n_boot": 5000,
+          "chrf": {
+            "delta": 1.08,
+            "ci_low": 0.16,
+            "ci_high": 2.04,
+            "bootstrap_win_rate": 0.9902,
+            "p_model_gt_base": 0.9902
+          },
+          "bleu": {
+            "delta": 1.86,
+            "ci_low": 0.2,
+            "ci_high": 3.54,
+            "bootstrap_win_rate": 0.9874,
+            "p_model_gt_base": 0.9874
+          },
+          "chrf_ci_nopunct": {
+            "delta": 2.11,
+            "ci_low": 1.18,
+            "ci_high": 3.1,
+            "bootstrap_win_rate": 1.0,
+            "p_model_gt_base": 1.0
+          }
+        }
+      }
+    },
+    "test_whatsapp_jaksel": {
+      "overall": {
+        "n": 200,
+        "chrf": 76.9,
+        "bleu": 60.98,
+        "word_acc": 81.48,
+        "exact_match": 17.0,
+        "english_preservation": {
+          "english_preservation_pct": 97.76,
+          "kept": 131,
+          "total": 134
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 96.43,
+          "entity_preservation_verbatim_pct": 85.71,
+          "entities_preserved": 54,
+          "entities_preserved_verbatim": 48,
+          "entities_total": 56,
+          "unexpected_entities_added": 2
+        }
+      },
+      "norm": {
+        "n": 100,
+        "chrf": 90.43,
+        "bleu": 76.64,
+        "word_acc": 92.37,
+        "exact_match": 34.0,
+        "english_preservation": {
+          "english_preservation_pct": 97.76,
+          "kept": 131,
+          "total": 134
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 28,
+          "entities_preserved_verbatim": 28,
+          "entities_total": 28,
+          "unexpected_entities_added": 0
+        }
+      },
+      "formal": {
+        "n": 100,
+        "chrf": 65.17,
+        "bleu": 44.5,
+        "word_acc": 71.17,
+        "exact_match": 0.0,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 92.86,
+          "entity_preservation_verbatim_pct": 71.43,
+          "entities_preserved": 26,
+          "entities_preserved_verbatim": 20,
+          "entities_total": 28,
+          "unexpected_entities_added": 2
+        }
+      }
+    }
+  }
+}

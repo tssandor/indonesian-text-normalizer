@@ -1,0 +1,504 @@
+{
+  "baseline": "deterministic_regex_mit_indocollex_stif_unigram",
+  "eval_dir": "data/eval_blind",
+  "formal_map_size": 2640,
+  "norm_map_size": 2616,
+  "slices": {
+    "blind_ambiguous": {
+      "overall": {
+        "n": 190,
+        "chrf": 77.67,
+        "bleu": 54.29,
+        "word_acc": 85.27,
+        "exact_match": 17.89,
+        "disambiguation": {
+          "disambiguation_acc_pct": 37.89,
+          "correct": 72,
+          "total": 190
+        }
+      },
+      "norm": {
+        "n": 95,
+        "chrf": 84.89,
+        "bleu": 64.6,
+        "word_acc": 91.34,
+        "exact_match": 31.58,
+        "disambiguation": {
+          "disambiguation_acc_pct": 38.95,
+          "correct": 37,
+          "total": 95
+        }
+      },
+      "formal": {
+        "n": 95,
+        "chrf": 70.74,
+        "bleu": 43.43,
+        "word_acc": 79.3,
+        "exact_match": 4.21,
+        "disambiguation": {
+          "disambiguation_acc_pct": 36.84,
+          "correct": 35,
+          "total": 95
+        }
+      }
+    },
+    "blind_fidelity_and_identity": {
+      "overall": {
+        "n": 140,
+        "chrf": 88.12,
+        "bleu": 80.18,
+        "word_acc": 91.52,
+        "exact_match": 52.86,
+        "entity_fidelity": {
+          "entity_preservation_pct": 91.75,
+          "entity_preservation_verbatim_pct": 90.72,
+          "entities_preserved": 178,
+          "entities_preserved_verbatim": 176,
+          "entities_total": 194,
+          "unexpected_entities_added": 4,
+          "sample_failures": [
+            {
+              "idx": "18",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "19",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "36",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "37",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "40",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "41",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "42",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "42",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "43",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "43",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "18",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "19",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "36",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "37",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "40",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "41",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "42",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "42",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "43",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "43",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 25.71,
+          "false_edit_word_pct": 3.7,
+          "edited_sentences": 18,
+          "total_sentences": 70
+        }
+      },
+      "norm": {
+        "n": 70,
+        "chrf": 92.34,
+        "bleu": 84.79,
+        "word_acc": 94.86,
+        "exact_match": 61.43,
+        "entity_fidelity": {
+          "entity_preservation_pct": 91.75,
+          "entity_preservation_verbatim_pct": 90.72,
+          "entities_preserved": 89,
+          "entities_preserved_verbatim": 88,
+          "entities_total": 97,
+          "unexpected_entities_added": 2,
+          "sample_failures": [
+            {
+              "idx": "9",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "18",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "20",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "21",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "21",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "24",
+              "entity": "Jl. Diponegoro No. 108B",
+              "source": "paket 12.5 kg dikirim k Jl. Diponegoro No. 108B Semarang 50241 ya mas",
+              "pred": "paket 12.5 kilogram dikirim ke Jalan. Diponegoro No. 108B Semarang 50241 ya mas"
+            },
+            {
+              "idx": "27",
+              "entity": "20.000 mAh",
+              "source": "baterai powerbank 20.000 mAh output 65W warna abu2 ready stok 15 unit",
+              "pred": "baterai powerbank 20.000 . output 65W warna abu-abu ready stok 15 unit"
+            },
+            {
+              "idx": "32",
+              "entity": "3.4 km",
+              "source": "jarak dr stasiun tugu k hotel 3.4 km, ongkos taksi sekitar Rp 22.000 aja",
+              "pred": "jarak dari stasiun tugu ke hotel 3.4 kamu, ongkos taksi sekitar Rp 22.000 aja"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "9",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "18",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "20",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "21",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "21",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "24",
+              "entity": "12.5 kg",
+              "source": "paket 12.5 kg dikirim k Jl. Diponegoro No. 108B Semarang 50241 ya mas",
+              "pred": "paket 12.5 kilogram dikirim ke Jalan. Diponegoro No. 108B Semarang 50241 ya mas"
+            },
+            {
+              "idx": "24",
+              "entity": "Jl. Diponegoro No. 108B",
+              "source": "paket 12.5 kg dikirim k Jl. Diponegoro No. 108B Semarang 50241 ya mas",
+              "pred": "paket 12.5 kilogram dikirim ke Jalan. Diponegoro No. 108B Semarang 50241 ya mas"
+            },
+            {
+              "idx": "27",
+              "entity": "20.000 mAh",
+              "source": "baterai powerbank 20.000 mAh output 65W warna abu2 ready stok 15 unit",
+              "pred": "baterai powerbank 20.000 . output 65W warna abu-abu ready stok 15 unit"
+            },
+            {
+              "idx": "32",
+              "entity": "3.4 km",
+              "source": "jarak dr stasiun tugu k hotel 3.4 km, ongkos taksi sekitar Rp 22.000 aja",
+              "pred": "jarak dari stasiun tugu ke hotel 3.4 kamu, ongkos taksi sekitar Rp 22.000 aja"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 25.71,
+          "false_edit_word_pct": 3.7,
+          "edited_sentences": 9,
+          "total_sentences": 35
+        }
+      },
+      "formal": {
+        "n": 70,
+        "chrf": 84.02,
+        "bleu": 75.22,
+        "word_acc": 88.21,
+        "exact_match": 44.29,
+        "entity_fidelity": {
+          "entity_preservation_pct": 91.75,
+          "entity_preservation_verbatim_pct": 90.72,
+          "entities_preserved": 89,
+          "entities_preserved_verbatim": 88,
+          "entities_total": 97,
+          "unexpected_entities_added": 2,
+          "sample_failures": [
+            {
+              "idx": "9",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "18",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "20",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "21",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "21",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "24",
+              "entity": "Jl. Diponegoro No. 108B",
+              "source": "paket 12.5 kg dikirim k Jl. Diponegoro No. 108B Semarang 50241 ya mas",
+              "pred": "paket 12.5 kilogram dikirim ke Jalan. Diponegoro No. 108B Semarang 50241 ya mas"
+            },
+            {
+              "idx": "27",
+              "entity": "20.000 mAh",
+              "source": "baterai powerbank 20.000 mAh output 65W warna abu2 ready stok 15 unit",
+              "pred": "baterai powerbank 20.000 . output 65W warna abu-abu ready stok 15 unit"
+            },
+            {
+              "idx": "32",
+              "entity": "3.4 km",
+              "source": "jarak dr stasiun tugu k hotel 3.4 km, ongkos taksi sekitar Rp 22.000 aja",
+              "pred": "jarak dari stasiun tugu ke hotel 3.4 kamu, ongkos taksi sekitar Rp 22.000 saja"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "9",
+              "entity": "Jl. Melati No. 42",
+              "source": "total 18 karton x Rp 42.000 = Rp 756.000 d antar k Jl. Melati No. 42 Yogyakarta",
+              "pred": "total 18 karton x Rp 42.000 = Rp 756.000 di antar ke Jalan. Melati No. 42 Yogyakarta"
+            },
+            {
+              "idx": "18",
+              "entity": "Pak Slamet",
+              "source": "no wa driver pengganti 0800-9911-2233 a.n. Pak Slamet, plat nomor B 4821 KXZ",
+              "pred": "no wa driver pengganti 0800-9911-2233 a.n. Pak Selamat, plat nomor B 4821 KXZ"
+            },
+            {
+              "idx": "20",
+              "entity": "DPS",
+              "source": "penerbangan ID-6120 dr SUB k DPS berangkat jam 09.15 WIB gate B7",
+              "pred": "penerbangan ID-6120 dari SUB ke DENPASAR berangkat jam 09.15 WIB gate B7"
+            },
+            {
+              "idx": "21",
+              "entity": "dr. Hendra Wijaya",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "21",
+              "entity": "RS Harapan Bunda",
+              "source": "jadwal pemeriksaan dr. Hendra Wijaya d RS Harapan Bunda hr rabu jam 13.00 - 16.00",
+              "pred": "jadwal pemeriksaan dari. Hendra Wijaya di RUMAH SAKIT Harapan Bunda hari rabu jam 13.00 - 16.00"
+            },
+            {
+              "idx": "24",
+              "entity": "12.5 kg",
+              "source": "paket 12.5 kg dikirim k Jl. Diponegoro No. 108B Semarang 50241 ya mas",
+              "pred": "paket 12.5 kilogram dikirim ke Jalan. Diponegoro No. 108B Semarang 50241 ya mas"
+            },
+            {
+              "idx": "24",
+              "entity": "Jl. Diponegoro No. 108B",
+              "source": "paket 12.5 kg dikirim k Jl. Diponegoro No. 108B Semarang 50241 ya mas",
+              "pred": "paket 12.5 kilogram dikirim ke Jalan. Diponegoro No. 108B Semarang 50241 ya mas"
+            },
+            {
+              "idx": "27",
+              "entity": "20.000 mAh",
+              "source": "baterai powerbank 20.000 mAh output 65W warna abu2 ready stok 15 unit",
+              "pred": "baterai powerbank 20.000 . output 65W warna abu-abu ready stok 15 unit"
+            },
+            {
+              "idx": "32",
+              "entity": "3.4 km",
+              "source": "jarak dr stasiun tugu k hotel 3.4 km, ongkos taksi sekitar Rp 22.000 aja",
+              "pred": "jarak dari stasiun tugu ke hotel 3.4 kamu, ongkos taksi sekitar Rp 22.000 saja"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 25.71,
+          "false_edit_word_pct": 3.7,
+          "edited_sentences": 9,
+          "total_sentences": 35
+        }
+      }
+    },
+    "blind_whatsapp_jaksel": {
+      "overall": {
+        "n": 130,
+        "chrf": 69.18,
+        "bleu": 49.19,
+        "word_acc": 78.72,
+        "exact_match": 21.54,
+        "english_preservation": {
+          "english_preservation_pct": 97.47,
+          "kept": 77,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 20,
+          "entities_preserved_verbatim": 20,
+          "entities_total": 20,
+          "unexpected_entities_added": 0
+        }
+      },
+      "norm": {
+        "n": 65,
+        "chrf": 85.53,
+        "bleu": 69.46,
+        "word_acc": 93.67,
+        "exact_match": 43.08,
+        "english_preservation": {
+          "english_preservation_pct": 97.47,
+          "kept": 77,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 10,
+          "entities_preserved_verbatim": 10,
+          "entities_total": 10,
+          "unexpected_entities_added": 0
+        }
+      },
+      "formal": {
+        "n": 65,
+        "chrf": 54.4,
+        "bleu": 28.81,
+        "word_acc": 64.43,
+        "exact_match": 0.0,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 10,
+          "entities_preserved_verbatim": 10,
+          "entities_total": 10,
+          "unexpected_entities_added": 0
+        }
+      }
+    }
+  }
+}

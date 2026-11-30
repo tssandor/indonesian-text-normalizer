@@ -1,0 +1,19 @@
+MerahModels — Indonesian Texting Normalizer
+Copyright 2026 MerahModels Contributors
+
+This project is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Upstream Pretrained Weights & Teachers Used During Training:
+- google/mt5-small (Google Research) — Apache-2.0
+- google/byt5-small (Google Research) — Apache-2.0
+- Qwen/Qwen3-32B-AWQ and Qwen/Qwen3-32B-FP8 (Alibaba Qwen Team) — Apache-2.0
+
+Upstream Datasets Used During Training / Evaluation:
+- haryoa/stif-indonesia (https://github.com/haryoa/stif-indonesia) — MIT License
+- haryoa/indo-collex (https://github.com/haryoa/indo-collex) — MIT License
+- HuggingFaceFW/fineweb-2 (ind_Latn) — ODC-By 1.0 (database license; subject to Common Crawl Terms of Use and underlying content rights per ODC-By §2.4)
+- HuggingFaceFW/fineweb-edu (sample-10BT) — ODC-By 1.0 (database license; subject to Common Crawl Terms of Use and underlying content rights per ODC-By §2.4)
+
+Authored code, model weights, and freshly authored evaluation slices in this
+repository are distributed under the Apache-2.0 license. FineWeb passages are
+used solely for training/distillation and are not redistributed in this release.

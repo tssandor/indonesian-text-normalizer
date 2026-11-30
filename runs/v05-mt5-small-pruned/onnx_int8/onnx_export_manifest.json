@@ -1,0 +1,70 @@
+{
+  "source_model": "runs/v05-mt5-small-pruned/model",
+  "vocab_size": 24576,
+  "is_byte_tokenizer": false,
+  "fp32": {
+    "total_bytes": 516679618,
+    "total_mib": 492.74,
+    "total_mb": 516.68,
+    "files": [
+      {
+        "file": "decoder_model.onnx",
+        "bytes": 201644650,
+        "mib": 192.3,
+        "mb": 201.64,
+        "sha256": "4738c2d2e450bf3dee4df863041127f7fb1eb123a7588800ac14388879fe5ba3"
+      },
+      {
+        "file": "decoder_with_past_model.onnx",
+        "bytes": 189038373,
+        "mib": 180.28,
+        "mb": 189.04,
+        "sha256": "add13fd659e84e8161fcc85b2ba513db569aa7acc4a4f859ece3b63aa3d5df22"
+      },
+      {
+        "file": "encoder_model.onnx",
+        "bytes": 125996595,
+        "mib": 120.16,
+        "mb": 126.0,
+        "sha256": "0b8f0982712f77b4357b87db2b10b90fb238688ffc1a9404ceebfd3cf7b8b8bb"
+      }
+    ]
+  },
+  "int8": {
+    "total_bytes": 168005185,
+    "total_mib": 160.22,
+    "total_mb": 168.01,
+    "files": [
+      {
+        "file": "decoder_model.onnx",
+        "bytes": 63439596,
+        "mib": 60.5,
+        "mb": 63.44,
+        "sha256": "c7004eb5bee7740c4476c5f21a49ca7199e2cddc2c3f9c01953ee27150115e0b"
+      },
+      {
+        "file": "decoder_with_past_model.onnx",
+        "bytes": 60246674,
+        "mib": 57.46,
+        "mb": 60.25,
+        "sha256": "c56f49145ea315f371f9ddb916653d847c4c43cddbb3812e8e771411a773a0fe"
+      },
+      {
+        "file": "encoder_model.onnx",
+        "bytes": 44318915,
+        "mib": 42.27,
+        "mb": 44.32,
+        "sha256": "21acfab3f391e502fbde77803a6491fd874173dc00655f41fe0e8aeadc570e70"
+      }
+    ],
+    "weight_type": "QUInt8",
+    "excluded_node_patterns": [
+      "/wo/"
+    ],
+    "excluded_node_counts": {
+      "decoder_model.onnx": 8,
+      "decoder_with_past_model.onnx": 8,
+      "encoder_model.onnx": 8
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "purpose": "Strictly blind v0.1 holdout benchmark frozen prior to v05 training (RFC-2606 fictitious entities).",
+  "license": "Apache-2.0",
+  "shorthand_keys_covered": [
+    "bg",
+    "bkn",
+    "blg",
+    "brg",
+    "bs",
+    "d",
+    "dr",
+    "hr",
+    "jd",
+    "kl",
+    "km",
+    "kt",
+    "lg",
+    "mkn",
+    "ms",
+    "slm",
+    "sm",
+    "tgl",
+    "tp"
+  ],
+  "n_shorthand_keys": 19,
+  "total_items": 460,
+  "blind_ambiguous": {
+    "count": 190,
+    "distinct_sources": 95,
+    "sha256": "f2d4416d044634c3f717e2c6511c9964a7b88a73a4ea997220341e639e4defda"
+  },
+  "blind_whatsapp_jaksel": {
+    "count": 130,
+    "distinct_sources": 65,
+    "sha256": "00cd2f690b434c836f96ce1ee6bcd8db6ce10207c805ccaf31e9312cf63b2d59"
+  },
+  "blind_fidelity_and_identity": {
+    "count": 140,
+    "distinct_sources": 70,
+    "sha256": "40ce7fffa34c1f9e8b83b7e9a81fb4658eb8d7d55a8e3e1c5ac51459d6cae1a9"
+  }
+}

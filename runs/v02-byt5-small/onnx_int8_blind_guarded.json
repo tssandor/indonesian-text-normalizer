@@ -1,0 +1,213 @@
+{
+  "model_dir": "runs/v02-byt5-small/onnx_int8",
+  "eval_dir": "data/eval_blind",
+  "guarded": true,
+  "guard_fallbacks_total": 6,
+  "bypassed_calls_total": 32,
+  "onnx_size_mib": 666.85,
+  "onnx_size_mb": 699.24,
+  "threads": 4,
+  "n_evaluated_calls": 460,
+  "n_generated_calls": 428,
+  "generated_decoding_steps_total": 33414,
+  "latency_short_5_30w_gen_only": {
+    "n_calls": 418,
+    "p50_ms": 219.0,
+    "mean_ms": 233.8,
+    "p95_ms": 333.9,
+    "n_distinct_sources": 209,
+    "excludes_bypassed_calls": true
+  },
+  "latency_short_5_30w_e2e": {
+    "n_calls": 442,
+    "p50_ms": 220.2,
+    "mean_ms": 225.4,
+    "p95_ms": 332.4,
+    "n_distinct_sources": 221,
+    "includes_bypassed_calls": 24
+  },
+  "ms_per_generated_step": 3.563,
+  "ms_per_output_utf8_byte_generated": 3.591,
+  "slices": {
+    "blind_ambiguous": {
+      "overall": {
+        "n": 190,
+        "chrf": 88.59,
+        "bleu": 73.29,
+        "word_acc": 91.75,
+        "exact_match": 22.11,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.05,
+          "correct": 173,
+          "total": 190
+        }
+      },
+      "norm": {
+        "n": 95,
+        "chrf": 94.0,
+        "bleu": 82.24,
+        "word_acc": 96.45,
+        "exact_match": 36.84,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.58,
+          "correct": 87,
+          "total": 95
+        }
+      },
+      "formal": {
+        "n": 95,
+        "chrf": 83.43,
+        "bleu": 64.31,
+        "word_acc": 87.15,
+        "exact_match": 7.37,
+        "disambiguation": {
+          "disambiguation_acc_pct": 90.53,
+          "correct": 86,
+          "total": 95
+        }
+      }
+    },
+    "blind_fidelity_and_identity": {
+      "overall": {
+        "n": 140,
+        "chrf": 94.07,
+        "bleu": 91.01,
+        "word_acc": 95.26,
+        "exact_match": 67.86,
+        "entity_fidelity": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 99.48,
+          "entities_preserved": 194,
+          "entities_preserved_verbatim": 193,
+          "entities_total": 194,
+          "unexpected_entities_added": 0,
+          "sample_failures": [],
+          "sample_verbatim_failures": [
+            {
+              "idx": "65",
+              "entity": "3.4 km",
+              "source": "jarak dr stasiun tugu k hotel 3.4 km, ongkos taksi sekitar Rp 22.000 aja",
+              "pred": "Jarak dari Stasiun Tugu ke hotel 3.4 kilometer, ongkos taksi sekitar Rp 22.000 saja"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 0.0,
+          "false_edit_word_pct": 0.0,
+          "edited_sentences": 0,
+          "total_sentences": 70
+        }
+      },
+      "norm": {
+        "n": 70,
+        "chrf": 96.8,
+        "bleu": 94.36,
+        "word_acc": 97.37,
+        "exact_match": 77.14,
+        "entity_fidelity": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 97,
+          "entities_preserved_verbatim": 97,
+          "entities_total": 97,
+          "unexpected_entities_added": 0,
+          "sample_failures": [],
+          "sample_verbatim_failures": []
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 0.0,
+          "false_edit_word_pct": 0.0,
+          "edited_sentences": 0,
+          "total_sentences": 35
+        }
+      },
+      "formal": {
+        "n": 70,
+        "chrf": 91.43,
+        "bleu": 87.7,
+        "word_acc": 93.18,
+        "exact_match": 58.57,
+        "entity_fidelity": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 98.97,
+          "entities_preserved": 97,
+          "entities_preserved_verbatim": 96,
+          "entities_total": 97,
+          "unexpected_entities_added": 0,
+          "sample_failures": [],
+          "sample_verbatim_failures": [
+            {
+              "idx": "32",
+              "entity": "3.4 km",
+              "source": "jarak dr stasiun tugu k hotel 3.4 km, ongkos taksi sekitar Rp 22.000 aja",
+              "pred": "Jarak dari Stasiun Tugu ke hotel 3.4 kilometer, ongkos taksi sekitar Rp 22.000 saja"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 0.0,
+          "false_edit_word_pct": 0.0,
+          "edited_sentences": 0,
+          "total_sentences": 35
+        }
+      }
+    },
+    "blind_whatsapp_jaksel": {
+      "overall": {
+        "n": 130,
+        "chrf": 78.22,
+        "bleu": 62.06,
+        "word_acc": 83.66,
+        "exact_match": 18.46,
+        "english_preservation": {
+          "english_preservation_pct": 98.73,
+          "kept": 78,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 85.0,
+          "entities_preserved": 20,
+          "entities_preserved_verbatim": 17,
+          "entities_total": 20,
+          "unexpected_entities_added": 0
+        }
+      },
+      "norm": {
+        "n": 65,
+        "chrf": 90.06,
+        "bleu": 77.15,
+        "word_acc": 93.47,
+        "exact_match": 36.92,
+        "english_preservation": {
+          "english_preservation_pct": 98.73,
+          "kept": 78,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 100.0,
+          "entities_preserved": 10,
+          "entities_preserved_verbatim": 10,
+          "entities_total": 10,
+          "unexpected_entities_added": 0
+        }
+      },
+      "formal": {
+        "n": 65,
+        "chrf": 67.64,
+        "bleu": 46.71,
+        "word_acc": 74.27,
+        "exact_match": 0.0,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 100.0,
+          "entity_preservation_verbatim_pct": 70.0,
+          "entities_preserved": 10,
+          "entities_preserved_verbatim": 7,
+          "entities_total": 10,
+          "unexpected_entities_added": 0
+        }
+      }
+    }
+  }
+}

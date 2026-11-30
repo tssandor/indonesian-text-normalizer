@@ -1,0 +1,5 @@
+# Fast Colab setup for vLLM offline Apache-2.0 synthetic Indonesian triplet generation.
+!pip install -qqq uv
+!uv pip install --system -qqq "vllm>=0.8.5" "huggingface-hub>=0.28.0" "sacrebleu>=2.4.0"
+import torch, vllm
+print("torch:", torch.__version__, "cuda:", torch.cuda.is_available(), "gpu:", torch.cuda.get_device_name(0) if torch.cuda.is_available() else "none", "vllm:", vllm.__version__)

@@ -1,0 +1,487 @@
+{
+  "model_dir": "runs/v02-byt5-small/onnx_int8",
+  "eval_dir": "data/eval_blind",
+  "guarded": false,
+  "guard_fallbacks_total": 0,
+  "bypassed_calls_total": 0,
+  "onnx_size_mib": 666.85,
+  "onnx_size_mb": 699.24,
+  "threads": 4,
+  "n_evaluated_calls": 460,
+  "n_generated_calls": 460,
+  "generated_decoding_steps_total": 32911,
+  "latency_short_5_30w_gen_only": {
+    "n_calls": 442,
+    "p50_ms": 159.4,
+    "mean_ms": 163.3,
+    "p95_ms": 212.7,
+    "n_distinct_sources": 221,
+    "excludes_bypassed_calls": true
+  },
+  "latency_short_5_30w_e2e": {
+    "n_calls": 442,
+    "p50_ms": 162.4,
+    "mean_ms": 166.4,
+    "p95_ms": 216.8,
+    "n_distinct_sources": 221,
+    "includes_bypassed_calls": 0
+  },
+  "ms_per_generated_step": 2.415,
+  "ms_per_output_utf8_byte_generated": 2.45,
+  "slices": {
+    "blind_ambiguous": {
+      "overall": {
+        "n": 190,
+        "chrf": 88.59,
+        "bleu": 73.29,
+        "word_acc": 91.75,
+        "exact_match": 22.11,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.05,
+          "correct": 173,
+          "total": 190
+        }
+      },
+      "norm": {
+        "n": 95,
+        "chrf": 94.0,
+        "bleu": 82.24,
+        "word_acc": 96.45,
+        "exact_match": 36.84,
+        "disambiguation": {
+          "disambiguation_acc_pct": 91.58,
+          "correct": 87,
+          "total": 95
+        }
+      },
+      "formal": {
+        "n": 95,
+        "chrf": 83.43,
+        "bleu": 64.31,
+        "word_acc": 87.15,
+        "exact_match": 7.37,
+        "disambiguation": {
+          "disambiguation_acc_pct": 90.53,
+          "correct": 86,
+          "total": 95
+        }
+      }
+    },
+    "blind_fidelity_and_identity": {
+      "overall": {
+        "n": 140,
+        "chrf": 92.53,
+        "bleu": 88.61,
+        "word_acc": 93.45,
+        "exact_match": 64.29,
+        "entity_fidelity": {
+          "entity_preservation_pct": 93.3,
+          "entity_preservation_verbatim_pct": 92.78,
+          "entities_preserved": 181,
+          "entities_preserved_verbatim": 180,
+          "entities_total": 194,
+          "unexpected_entities_added": 6,
+          "sample_failures": [
+            {
+              "idx": "0",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "0",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "1",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "1",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "11",
+              "entity": "7 WITA",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "11",
+              "entity": "7 WIB",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "46",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "46",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "46",
+              "entity": "21.00",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "47",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "0",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "0",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "1",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "1",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "11",
+              "entity": "7 WITA",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "11",
+              "entity": "7 WIB",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "46",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "46",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "46",
+              "entity": "21.00",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "47",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 14.29,
+          "false_edit_word_pct": 5.4,
+          "edited_sentences": 10,
+          "total_sentences": 70
+        }
+      },
+      "norm": {
+        "n": 70,
+        "chrf": 94.68,
+        "bleu": 91.46,
+        "word_acc": 95.11,
+        "exact_match": 74.29,
+        "entity_fidelity": {
+          "entity_preservation_pct": 94.85,
+          "entity_preservation_verbatim_pct": 94.85,
+          "entities_preserved": 92,
+          "entities_preserved_verbatim": 92,
+          "entities_total": 97,
+          "unexpected_entities_added": 2,
+          "sample_failures": [
+            {
+              "idx": "0",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "0",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "21.00",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "0",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "0",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya Kak."
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "21.00",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 14.29,
+          "false_edit_word_pct": 5.86,
+          "edited_sentences": 5,
+          "total_sentences": 35
+        }
+      },
+      "formal": {
+        "n": 70,
+        "chrf": 90.45,
+        "bleu": 85.78,
+        "word_acc": 91.81,
+        "exact_match": 54.29,
+        "entity_fidelity": {
+          "entity_preservation_pct": 91.75,
+          "entity_preservation_verbatim_pct": 90.72,
+          "entities_preserved": 89,
+          "entities_preserved_verbatim": 88,
+          "entities_total": 97,
+          "unexpected_entities_added": 4,
+          "sample_failures": [
+            {
+              "idx": "0",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "0",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "5",
+              "entity": "7 WITA",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "5",
+              "entity": "7 WIB",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "21.00",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "34",
+              "entity": "🙏",
+              "source": "kode OTP 739104 jgn dikasih k siapa2 termasuk yg ngaku dr bank ya 🙏",
+              "pred": "Kode OTP 739104 jangan diberikan kepada siapa-siapa termasuk yang mengaku dari bank ya"
+            }
+          ],
+          "sample_verbatim_failures": [
+            {
+              "idx": "0",
+              "entity": "Rp 100000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "0",
+              "entity": "Rp 10000000000",
+              "source": "totalnya Rp 100000000000, bkn Rp 10000000000 ya kak.",
+              "pred": "Totalnya Rp 1000000000, bukan Rp 1000000000 ya, Kak."
+            },
+            {
+              "idx": "5",
+              "entity": "7 WITA",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "5",
+              "entity": "7 WIB",
+              "source": "rapat d mulai jam 7 WITA jgn sampe ketuker sm 7 WIB ya gaes",
+              "pred": "Rapat dimulai pukul 7.00 WITA jangan sampai terlambat sampai pukul 7.00 WIB ya, Kak"
+            },
+            {
+              "idx": "23",
+              "entity": "<s>50rb</s>",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "40rb",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "23",
+              "entity": "21.00",
+              "source": "promo harga <s>50rb</s> jd 40rb aja khusus hari ini sampe jam 21.00",
+              "pred": "Promo harga 50rb"
+            },
+            {
+              "idx": "32",
+              "entity": "3.4 km",
+              "source": "jarak dr stasiun tugu k hotel 3.4 km, ongkos taksi sekitar Rp 22.000 aja",
+              "pred": "Jarak dari Stasiun Tugu ke hotel 3.4 kilometer, ongkos taksi sekitar Rp 22.000 saja"
+            },
+            {
+              "idx": "34",
+              "entity": "🙏",
+              "source": "kode OTP 739104 jgn dikasih k siapa2 termasuk yg ngaku dr bank ya 🙏",
+              "pred": "Kode OTP 739104 jangan diberikan kepada siapa-siapa termasuk yang mengaku dari bank ya"
+            }
+          ]
+        },
+        "clean_false_edit": {
+          "false_edit_sentence_pct": 14.29,
+          "false_edit_word_pct": 4.94,
+          "edited_sentences": 5,
+          "total_sentences": 35
+        }
+      }
+    },
+    "blind_whatsapp_jaksel": {
+      "overall": {
+        "n": 130,
+        "chrf": 67.07,
+        "bleu": 49.81,
+        "word_acc": 70.84,
+        "exact_match": 17.69,
+        "english_preservation": {
+          "english_preservation_pct": 94.94,
+          "kept": 75,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 60.0,
+          "entity_preservation_verbatim_pct": 55.0,
+          "entities_preserved": 12,
+          "entities_preserved_verbatim": 11,
+          "entities_total": 20,
+          "unexpected_entities_added": 2
+        }
+      },
+      "norm": {
+        "n": 65,
+        "chrf": 77.13,
+        "bleu": 62.75,
+        "word_acc": 79.82,
+        "exact_match": 35.38,
+        "english_preservation": {
+          "english_preservation_pct": 94.94,
+          "kept": 75,
+          "total": 79
+        },
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 70.0,
+          "entity_preservation_verbatim_pct": 70.0,
+          "entities_preserved": 7,
+          "entities_preserved_verbatim": 7,
+          "entities_total": 10,
+          "unexpected_entities_added": 0
+        }
+      },
+      "formal": {
+        "n": 65,
+        "chrf": 58.1,
+        "bleu": 37.43,
+        "word_acc": 62.25,
+        "exact_match": 0.0,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 50.0,
+          "entity_preservation_verbatim_pct": 40.0,
+          "entities_preserved": 5,
+          "entities_preserved_verbatim": 4,
+          "entities_total": 10,
+          "unexpected_entities_added": 2
+        }
+      }
+    }
+  }
+}

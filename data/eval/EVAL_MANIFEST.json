@@ -1,0 +1,18 @@
+{
+  "test_ambiguous_shorthand": {
+    "count": 224,
+    "distinct_sources": 112,
+    "sha256": "b09961b563453cda0e16ee2a361dcef2deb519d6f142ca9c72dc0423f185f82d"
+  },
+  "test_whatsapp_jaksel": {
+    "count": 200,
+    "distinct_sources": 100,
+    "sha256": "c64d974d92c4cd2fe21ac64a770245c233b1fc6531a446d368fbb3f97ae443c2"
+  },
+  "test_fidelity_and_identity": {
+    "count": 200,
+    "distinct_entity_sources": 50,
+    "distinct_clean_sources": 50,
+    "sha256": "26abe712fb19cd83b3662011092860432fda6bc3b84137d3a5ec2fc39986f371"
+  }
+}

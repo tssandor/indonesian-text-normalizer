@@ -1,0 +1,1066 @@
+{
+  "Qwen/Qwen3-0.6B": {
+    "model": "Qwen/Qwen3-0.6B",
+    "slices": {
+      "test_stif_real": {
+        "n": 363,
+        "chrf": 46.23,
+        "bleu": 18.7,
+        "word_acc": 49.85,
+        "exact_match": 0.0,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 71.43,
+          "entity_preservation_verbatim_pct": 71.43,
+          "entities_preserved": 5,
+          "entities_preserved_verbatim": 5,
+          "entities_total": 7,
+          "unexpected_entities_added": 11
+        },
+        "detokenized": {
+          "n": 363,
+          "chrf": 46.26,
+          "bleu": 18.43,
+          "word_acc": 49.85,
+          "exact_match": 0.0,
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 71.43,
+            "entity_preservation_verbatim_pct": 71.43,
+            "entities_preserved": 5,
+            "entities_preserved_verbatim": 5,
+            "entities_total": 7,
+            "unexpected_entities_added": 11
+          }
+        }
+      },
+      "test_ambiguous_shorthand": {
+        "overall": {
+          "n": 224,
+          "chrf": 55.92,
+          "bleu": 29.69,
+          "word_acc": 62.81,
+          "exact_match": 0.45,
+          "disambiguation": {
+            "disambiguation_acc_pct": 9.82,
+            "correct": 22,
+            "total": 224
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 92.5,
+            "entity_preservation_verbatim_pct": 92.5,
+            "entities_preserved": 74,
+            "entities_preserved_verbatim": 74,
+            "entities_total": 80,
+            "unexpected_entities_added": 5
+          }
+        },
+        "norm": {
+          "n": 112,
+          "chrf": 62.56,
+          "bleu": 36.61,
+          "word_acc": 70.01,
+          "exact_match": 0.89,
+          "disambiguation": {
+            "disambiguation_acc_pct": 8.93,
+            "correct": 10,
+            "total": 112
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 95.0,
+            "entity_preservation_verbatim_pct": 95.0,
+            "entities_preserved": 38,
+            "entities_preserved_verbatim": 38,
+            "entities_total": 40,
+            "unexpected_entities_added": 1
+          }
+        },
+        "formal": {
+          "n": 112,
+          "chrf": 49.78,
+          "bleu": 22.77,
+          "word_acc": 55.7,
+          "exact_match": 0.0,
+          "disambiguation": {
+            "disambiguation_acc_pct": 10.71,
+            "correct": 12,
+            "total": 112
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 90.0,
+            "entity_preservation_verbatim_pct": 90.0,
+            "entities_preserved": 36,
+            "entities_preserved_verbatim": 36,
+            "entities_total": 40,
+            "unexpected_entities_added": 4
+          }
+        }
+      },
+      "test_whatsapp_jaksel": {
+        "overall": {
+          "n": 200,
+          "chrf": 46.85,
+          "bleu": 21.13,
+          "word_acc": 50.36,
+          "exact_match": 1.0,
+          "english_preservation": {
+            "english_preservation_pct": 77.61,
+            "kept": 104,
+            "total": 134
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 98.21,
+            "entity_preservation_verbatim_pct": 92.86,
+            "entities_preserved": 55,
+            "entities_preserved_verbatim": 52,
+            "entities_total": 56,
+            "unexpected_entities_added": 3
+          }
+        },
+        "norm": {
+          "n": 100,
+          "chrf": 56.83,
+          "bleu": 28.82,
+          "word_acc": 60.33,
+          "exact_match": 2.0,
+          "english_preservation": {
+            "english_preservation_pct": 77.61,
+            "kept": 104,
+            "total": 134
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 100.0,
+            "entity_preservation_verbatim_pct": 92.86,
+            "entities_preserved": 28,
+            "entities_preserved_verbatim": 26,
+            "entities_total": 28,
+            "unexpected_entities_added": 1
+          }
+        },
+        "formal": {
+          "n": 100,
+          "chrf": 38.23,
+          "bleu": 12.66,
+          "word_acc": 40.93,
+          "exact_match": 0.0,
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 96.43,
+            "entity_preservation_verbatim_pct": 92.86,
+            "entities_preserved": 27,
+            "entities_preserved_verbatim": 26,
+            "entities_total": 28,
+            "unexpected_entities_added": 2
+          }
+        }
+      },
+      "test_fidelity_and_identity": {
+        "overall": {
+          "n": 200,
+          "chrf": 74.88,
+          "bleu": 62.5,
+          "word_acc": 78.63,
+          "exact_match": 26.5,
+          "entity_fidelity": {
+            "entity_preservation_pct": 96.62,
+            "entity_preservation_verbatim_pct": 91.22,
+            "entities_preserved": 286,
+            "entities_preserved_verbatim": 270,
+            "entities_total": 296,
+            "unexpected_entities_added": 12,
+            "sample_failures": [
+              {
+                "idx": "7",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi saya, lu nomor 0812-3456-7890 sangat cepat, kurirnya sudah sampai gerbang."
+              },
+              {
+                "idx": "29",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "paket berat 3,5 kg ongkirnya sangat Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "31",
+                "entity": "cs.support@kirimcepat.id",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "31",
+                "entity": "@andi_ops",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "36",
+                "entity": "Hendrawan",
+                "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+                "pred": "Gue jemput lu di Terminal 3 Soekarno-Hatta Gate 4 jam 11.20."
+              },
+              {
+                "idx": "58",
+                "entity": "KA-24",
+                "source": "tiket kereta KA-24 Argo Bromo Anggrek kursi 6A berangkat jam 20.30 dr Gambir",
+                "pred": "Kursi 6A, Argo Bromo Anggrek, jam 20.30, dari Gambir."
+              },
+              {
+                "idx": "79",
+                "entity": "Agus Santoso",
+                "source": "jadwal dokter dr. Agus Santoso d RS Pondok Indah hr selasa jam 15.00 - 18.00",
+                "pred": "jadwal dokter saya di RS Pondok Indah pada hari Selasa jam 15.00 - 18.00."
+              },
+              {
+                "idx": "80",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "Voucher #VCH-2026A potongan 50rb sambil jam 23.59 malam"
+              },
+              {
+                "idx": "81",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "klaim voucher #VCH-2026A potongan 50rb sambil jam 23.59 malam ini"
+              },
+              {
+                "idx": "87",
+                "entity": "12.8",
+                "source": "total berat kargo 12.8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834",
+                "pred": "total berat kargo 12,8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834"
+              }
+            ],
+            "sample_verbatim_failures": [
+              {
+                "idx": "6",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi budi via nomor 0812-3456-7890, kurir sudah sampai gerbang."
+              },
+              {
+                "idx": "7",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi saya, lu nomor 0812-3456-7890 sangat cepat, kurirnya sudah sampai gerbang."
+              },
+              {
+                "idx": "12",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "harga sewa bulanan Rp 4.500.000, termasuk listrik Rp 350.000 per bulan."
+              },
+              {
+                "idx": "13",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "harga sewa bulanan Rp 4.500.000, termasuk listrik Rp 350.000 per bulan"
+              },
+              {
+                "idx": "28",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3.5 kg ongkirnya Rp 42.000, tujuan Jl. Diponegoro No. 17 Bandung 40115."
+              },
+              {
+                "idx": "29",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "paket berat 3,5 kg ongkirnya sangat Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "31",
+                "entity": "cs.support@kirimcepat.id",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "31",
+                "entity": "@andi_ops",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "36",
+                "entity": "Hendrawan",
+                "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+                "pred": "Gue jemput lu di Terminal 3 Soekarno-Hatta Gate 4 jam 11.20."
+              },
+              {
+                "idx": "37",
+                "entity": "Hendrawan",
+                "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+                "pred": "Saya jemput pak hendrawan di Terminal 3 Soekarno-Hatta, Gate 4, sangat sedang 11.20."
+              }
+            ]
+          },
+          "clean_false_edit": {
+            "false_edit_sentence_pct": 53.0,
+            "false_edit_word_pct": 27.09,
+            "edited_sentences": 53,
+            "total_sentences": 100
+          }
+        },
+        "norm": {
+          "n": 100,
+          "chrf": 83.16,
+          "bleu": 72.2,
+          "word_acc": 86.53,
+          "exact_match": 37.0,
+          "entity_fidelity": {
+            "entity_preservation_pct": 97.97,
+            "entity_preservation_verbatim_pct": 93.24,
+            "entities_preserved": 145,
+            "entities_preserved_verbatim": 138,
+            "entities_total": 148,
+            "unexpected_entities_added": 4,
+            "sample_failures": [
+              {
+                "idx": "18",
+                "entity": "Hendrawan",
+                "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+                "pred": "Gue jemput lu di Terminal 3 Soekarno-Hatta Gate 4 jam 11.20."
+              },
+              {
+                "idx": "29",
+                "entity": "KA-24",
+                "source": "tiket kereta KA-24 Argo Bromo Anggrek kursi 6A berangkat jam 20.30 dr Gambir",
+                "pred": "Kursi 6A, Argo Bromo Anggrek, jam 20.30, dari Gambir."
+              },
+              {
+                "idx": "40",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "Voucher #VCH-2026A potongan 50rb sambil jam 23.59 malam"
+              }
+            ],
+            "sample_verbatim_failures": [
+              {
+                "idx": "3",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi budi via nomor 0812-3456-7890, kurir sudah sampai gerbang."
+              },
+              {
+                "idx": "6",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "harga sewa bulanan Rp 4.500.000, termasuk listrik Rp 350.000 per bulan."
+              },
+              {
+                "idx": "14",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3.5 kg ongkirnya Rp 42.000, tujuan Jl. Diponegoro No. 17 Bandung 40115."
+              },
+              {
+                "idx": "18",
+                "entity": "Hendrawan",
+                "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+                "pred": "Gue jemput lu di Terminal 3 Soekarno-Hatta Gate 4 jam 11.20."
+              },
+              {
+                "idx": "19",
+                "entity": "Sri",
+                "source": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri",
+                "pred": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya, bu sri"
+              },
+              {
+                "idx": "20",
+                "entity": "Rp 25jt",
+                "source": "dp rumah Rp 25jt udah sy transfer ke Mandiri 1330098765432 a.n. Dewi Lestari",
+                "pred": "Rp 25 juta transfer ke Mandiri 1330098765432, a.n. Dewi Lestari."
+              },
+              {
+                "idx": "29",
+                "entity": "KA-24",
+                "source": "tiket kereta KA-24 Argo Bromo Anggrek kursi 6A berangkat jam 20.30 dr Gambir",
+                "pred": "Kursi 6A, Argo Bromo Anggrek, jam 20.30, dari Gambir."
+              },
+              {
+                "idx": "36",
+                "entity": "@rizky_dev",
+                "source": "sy udah daftar webinar lewat https://event.devindo.org/reg?id=409 pake akun @rizky_dev",
+                "pred": "Aku sudah daftar webinar lewat [https://event.devindo.org/reg?id=409](https://event.devindo.org/reg?id=409) dengan akun @rizky_dev."
+              },
+              {
+                "idx": "40",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "Voucher #VCH-2026A potongan 50rb sambil jam 23.59 malam"
+              },
+              {
+                "idx": "46",
+                "entity": "@infra_bot",
+                "source": "cek dokumentasi api d https://docs.merahmodels.dev/v1/norm dan lapor bug ke @infra_bot",
+                "pred": "Cek dokumentasi API di [https://docs.merahmodels.dev/v1/norm] dan lapor bug ke @infra_bot."
+              }
+            ]
+          },
+          "clean_false_edit": {
+            "false_edit_sentence_pct": 36.0,
+            "false_edit_word_pct": 11.45,
+            "edited_sentences": 18,
+            "total_sentences": 50
+          }
+        },
+        "formal": {
+          "n": 100,
+          "chrf": 67.03,
+          "bleu": 53.21,
+          "word_acc": 70.88,
+          "exact_match": 16.0,
+          "entity_fidelity": {
+            "entity_preservation_pct": 95.27,
+            "entity_preservation_verbatim_pct": 89.19,
+            "entities_preserved": 141,
+            "entities_preserved_verbatim": 132,
+            "entities_total": 148,
+            "unexpected_entities_added": 8,
+            "sample_failures": [
+              {
+                "idx": "3",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi saya, lu nomor 0812-3456-7890 sangat cepat, kurirnya sudah sampai gerbang."
+              },
+              {
+                "idx": "14",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "paket berat 3,5 kg ongkirnya sangat Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "15",
+                "entity": "cs.support@kirimcepat.id",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "15",
+                "entity": "@andi_ops",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "39",
+                "entity": "Agus Santoso",
+                "source": "jadwal dokter dr. Agus Santoso d RS Pondok Indah hr selasa jam 15.00 - 18.00",
+                "pred": "jadwal dokter saya di RS Pondok Indah pada hari Selasa jam 15.00 - 18.00."
+              },
+              {
+                "idx": "40",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "klaim voucher #VCH-2026A potongan 50rb sambil jam 23.59 malam ini"
+              },
+              {
+                "idx": "43",
+                "entity": "12.8",
+                "source": "total berat kargo 12.8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834",
+                "pred": "total berat kargo 12,8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834"
+              }
+            ],
+            "sample_verbatim_failures": [
+              {
+                "idx": "3",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi saya, lu nomor 0812-3456-7890 sangat cepat, kurirnya sudah sampai gerbang."
+              },
+              {
+                "idx": "6",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "harga sewa bulanan Rp 4.500.000, termasuk listrik Rp 350.000 per bulan"
+              },
+              {
+                "idx": "14",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "paket berat 3,5 kg ongkirnya sangat Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "15",
+                "entity": "cs.support@kirimcepat.id",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "15",
+                "entity": "@andi_ops",
+                "source": "tolong cc cs.support@kirimcepat.id sm @andi_ops biar tiket #TKT-5519 cepet diproses",
+                "pred": "Saya, lu, gue, Anda, kamu, sangat, sedang, tidak, biar, tiket #TKT-5519 cepet diproses."
+              },
+              {
+                "idx": "18",
+                "entity": "Hendrawan",
+                "source": "bsk sy jemput pak hendrawan d Terminal 3 Soekarno-Hatta gate 4 jam 11.20",
+                "pred": "Saya jemput pak hendrawan di Terminal 3 Soekarno-Hatta, Gate 4, sangat sedang 11.20."
+              },
+              {
+                "idx": "19",
+                "entity": "Sri",
+                "source": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri",
+                "pred": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya, bu sri"
+              },
+              {
+                "idx": "20",
+                "entity": "Rp 25jt",
+                "source": "dp rumah Rp 25jt udah sy transfer ke Mandiri 1330098765432 a.n. Dewi Lestari",
+                "pred": "Saya rumah Rp 25 juta telah transfer ke Mandiri 1330098765432, a.n. Dewi Lestari."
+              },
+              {
+                "idx": "22",
+                "entity": "dika.pratama@gmail.com",
+                "source": "cek status klaim d https://portal.asuransi-ku.id/claim/88231 pake email dika.pratama@gmail.com",
+                "pred": "Cek status klaim via [https://portal.asuransi-ku.id/claim/88231] menggunakan email dika.pratama@gmail.com."
+              },
+              {
+                "idx": "31",
+                "entity": "kartini.w@yahoo.co.id",
+                "source": "kontak darurat: Bu Kartini (+62 813-4400-7711) atau email kartini.w@yahoo.co.id",
+                "pred": "Kontak darurat: Saya Kartini (+62 813-4400-7711) atau email Anda Kartini.w@yahoo.co.id"
+              }
+            ]
+          },
+          "clean_false_edit": {
+            "false_edit_sentence_pct": 70.0,
+            "false_edit_word_pct": 42.73,
+            "edited_sentences": 35,
+            "total_sentences": 50
+          }
+        }
+      }
+    },
+    "elapsed_sec": 215.3
+  },
+  "Qwen/Qwen3-1.7B": {
+    "model": "Qwen/Qwen3-1.7B",
+    "slices": {
+      "test_stif_real": {
+        "n": 363,
+        "chrf": 54.41,
+        "bleu": 24.31,
+        "word_acc": 62.07,
+        "exact_match": 0.0,
+        "entity_fidelity_auto": {
+          "entity_preservation_pct": 28.57,
+          "entity_preservation_verbatim_pct": 28.57,
+          "entities_preserved": 2,
+          "entities_preserved_verbatim": 2,
+          "entities_total": 7,
+          "unexpected_entities_added": 9
+        },
+        "detokenized": {
+          "n": 363,
+          "chrf": 54.5,
+          "bleu": 24.19,
+          "word_acc": 62.34,
+          "exact_match": 1.65,
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 28.57,
+            "entity_preservation_verbatim_pct": 28.57,
+            "entities_preserved": 2,
+            "entities_preserved_verbatim": 2,
+            "entities_total": 7,
+            "unexpected_entities_added": 9
+          }
+        }
+      },
+      "test_ambiguous_shorthand": {
+        "overall": {
+          "n": 224,
+          "chrf": 68.94,
+          "bleu": 43.49,
+          "word_acc": 76.09,
+          "exact_match": 2.68,
+          "disambiguation": {
+            "disambiguation_acc_pct": 33.93,
+            "correct": 76,
+            "total": 224
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 97.5,
+            "entity_preservation_verbatim_pct": 87.5,
+            "entities_preserved": 78,
+            "entities_preserved_verbatim": 70,
+            "entities_total": 80,
+            "unexpected_entities_added": 2
+          }
+        },
+        "norm": {
+          "n": 112,
+          "chrf": 74.18,
+          "bleu": 50.36,
+          "word_acc": 80.67,
+          "exact_match": 5.36,
+          "disambiguation": {
+            "disambiguation_acc_pct": 28.57,
+            "correct": 32,
+            "total": 112
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 97.5,
+            "entity_preservation_verbatim_pct": 95.0,
+            "entities_preserved": 39,
+            "entities_preserved_verbatim": 38,
+            "entities_total": 40,
+            "unexpected_entities_added": 1
+          }
+        },
+        "formal": {
+          "n": 112,
+          "chrf": 64.1,
+          "bleu": 36.85,
+          "word_acc": 71.57,
+          "exact_match": 0.0,
+          "disambiguation": {
+            "disambiguation_acc_pct": 39.29,
+            "correct": 44,
+            "total": 112
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 97.5,
+            "entity_preservation_verbatim_pct": 80.0,
+            "entities_preserved": 39,
+            "entities_preserved_verbatim": 32,
+            "entities_total": 40,
+            "unexpected_entities_added": 1
+          }
+        }
+      },
+      "test_whatsapp_jaksel": {
+        "overall": {
+          "n": 200,
+          "chrf": 58.8,
+          "bleu": 31.66,
+          "word_acc": 64.69,
+          "exact_match": 3.0,
+          "english_preservation": {
+            "english_preservation_pct": 91.04,
+            "kept": 122,
+            "total": 134
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 94.64,
+            "entity_preservation_verbatim_pct": 89.29,
+            "entities_preserved": 53,
+            "entities_preserved_verbatim": 50,
+            "entities_total": 56,
+            "unexpected_entities_added": 3
+          }
+        },
+        "norm": {
+          "n": 100,
+          "chrf": 69.06,
+          "bleu": 42.43,
+          "word_acc": 73.53,
+          "exact_match": 6.0,
+          "english_preservation": {
+            "english_preservation_pct": 91.04,
+            "kept": 122,
+            "total": 134
+          },
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 96.43,
+            "entity_preservation_verbatim_pct": 92.86,
+            "entities_preserved": 27,
+            "entities_preserved_verbatim": 26,
+            "entities_total": 28,
+            "unexpected_entities_added": 1
+          }
+        },
+        "formal": {
+          "n": 100,
+          "chrf": 50.02,
+          "bleu": 20.87,
+          "word_acc": 56.32,
+          "exact_match": 0.0,
+          "entity_fidelity_auto": {
+            "entity_preservation_pct": 92.86,
+            "entity_preservation_verbatim_pct": 85.71,
+            "entities_preserved": 26,
+            "entities_preserved_verbatim": 24,
+            "entities_total": 28,
+            "unexpected_entities_added": 2
+          }
+        }
+      },
+      "test_fidelity_and_identity": {
+        "overall": {
+          "n": 200,
+          "chrf": 81.35,
+          "bleu": 72.59,
+          "word_acc": 84.35,
+          "exact_match": 48.0,
+          "entity_fidelity": {
+            "entity_preservation_pct": 95.61,
+            "entity_preservation_verbatim_pct": 92.23,
+            "entities_preserved": 283,
+            "entities_preserved_verbatim": 273,
+            "entities_total": 296,
+            "unexpected_entities_added": 13,
+            "sample_failures": [
+              {
+                "idx": "15",
+                "entity": "JNE88291034",
+                "source": "pesanan #ORD-77419 atas nama Rina Kusuma udah dikirim via JNE88291034",
+                "pred": "pesanan #ORD-77419 atas nama Rina Kusuma telah dikirim via JNE 88291034"
+              },
+              {
+                "idx": "19",
+                "entity": "+62 811-9988-2233",
+                "source": "wa sy d +62 811-9988-2233 kl dokumen kontrak udah ditandatangani",
+                "pred": "Saya mengirimkan dokumen kontrak telah ditandatangani."
+              },
+              {
+                "idx": "28",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5kg ongkir Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "29",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5 kg dengan ongkir Rp 42.000, tujuan Jl. Diponegoro No. 17, Bandung 40115."
+              },
+              {
+                "idx": "65",
+                "entity": "28/11/2026",
+                "source": "stok gudang per 28/11/2026 sisa 145 unit d rak B-12 dan 38 unit d rak C-04",
+                "pred": "Stok gudang per 28 November 2026 sisa 145 unit di rak B-12 dan 38 unit di rak C-04."
+              },
+              {
+                "idx": "67",
+                "entity": "18/09/2026",
+                "source": "pajak kendaraan Rp 2.340.000 plat B 1945 KJX jatuh tempo 18/09/2026",
+                "pred": "Pajak kendaraan Rp 2.340.000, plat B 1945 KJX jatuh tempo 18 September 2026."
+              },
+              {
+                "idx": "80",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "klaim voucher #VCH-2026A potongan Rp 50 juta sebelum jam 23.59 malam ini"
+              },
+              {
+                "idx": "81",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "klaim voucher #VCH-2026A potongan Rp 50 juta sebelum jam 23.59 ini"
+              },
+              {
+                "idx": "85",
+                "entity": "Bintaro Jaya Sektor 7",
+                "source": "rumah pak wawan d Perumahan Bintaro Jaya Sektor 7 Blok F2 No. 19 Tangerang Selatan",
+                "pred": "rumah Pak Wawan di Perumahan Bintaro Jaya, Sektor 7, Blok F2, No. 19, Tangerang Selatan"
+              },
+              {
+                "idx": "85",
+                "entity": "Blok F2 No. 19",
+                "source": "rumah pak wawan d Perumahan Bintaro Jaya Sektor 7 Blok F2 No. 19 Tangerang Selatan",
+                "pred": "rumah Pak Wawan di Perumahan Bintaro Jaya, Sektor 7, Blok F2, No. 19, Tangerang Selatan"
+              }
+            ],
+            "sample_verbatim_failures": [
+              {
+                "idx": "6",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi pak budi di nomor 0812-3456-7890 karena kurirnya sudah sampai gerbang"
+              },
+              {
+                "idx": "7",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi pak budi via nomor 0812-3456-7890, karena kurirnya sudah sampai gerbang"
+              },
+              {
+                "idx": "12",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "Harga sewa bulanan Rp 4.500.000 belum termasuk listrik Rp 350 rb per bulan"
+              },
+              {
+                "idx": "13",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "Harga sewa bulanan Rp 4.500.000 belum termasuk listrik Rp 350 rb per bulan."
+              },
+              {
+                "idx": "15",
+                "entity": "JNE88291034",
+                "source": "pesanan #ORD-77419 atas nama Rina Kusuma udah dikirim via JNE88291034",
+                "pred": "pesanan #ORD-77419 atas nama Rina Kusuma telah dikirim via JNE 88291034"
+              },
+              {
+                "idx": "19",
+                "entity": "+62 811-9988-2233",
+                "source": "wa sy d +62 811-9988-2233 kl dokumen kontrak udah ditandatangani",
+                "pred": "Saya mengirimkan dokumen kontrak telah ditandatangani."
+              },
+              {
+                "idx": "28",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5kg ongkir Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "29",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5 kg dengan ongkir Rp 42.000, tujuan Jl. Diponegoro No. 17, Bandung 40115."
+              },
+              {
+                "idx": "38",
+                "entity": "Sri",
+                "source": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri",
+                "pred": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri"
+              },
+              {
+                "idx": "39",
+                "entity": "Sri",
+                "source": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri",
+                "pred": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri"
+              }
+            ]
+          },
+          "clean_false_edit": {
+            "false_edit_sentence_pct": 24.0,
+            "false_edit_word_pct": 18.72,
+            "edited_sentences": 24,
+            "total_sentences": 100
+          }
+        },
+        "norm": {
+          "n": 100,
+          "chrf": 91.19,
+          "bleu": 84.72,
+          "word_acc": 93.79,
+          "exact_match": 63.0,
+          "entity_fidelity": {
+            "entity_preservation_pct": 97.97,
+            "entity_preservation_verbatim_pct": 95.27,
+            "entities_preserved": 145,
+            "entities_preserved_verbatim": 141,
+            "entities_total": 148,
+            "unexpected_entities_added": 5,
+            "sample_failures": [
+              {
+                "idx": "14",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5kg ongkir Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "40",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "klaim voucher #VCH-2026A potongan Rp 50 juta sebelum jam 23.59 malam ini"
+              },
+              {
+                "idx": "43",
+                "entity": "12.8",
+                "source": "total berat kargo 12.8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834",
+                "pred": "total berat kargo 12,8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834"
+              }
+            ],
+            "sample_verbatim_failures": [
+              {
+                "idx": "3",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi pak budi di nomor 0812-3456-7890 karena kurirnya sudah sampai gerbang"
+              },
+              {
+                "idx": "6",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "Harga sewa bulanan Rp 4.500.000 belum termasuk listrik Rp 350 rb per bulan"
+              },
+              {
+                "idx": "14",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5kg ongkir Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115"
+              },
+              {
+                "idx": "19",
+                "entity": "Sri",
+                "source": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri",
+                "pred": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri"
+              },
+              {
+                "idx": "40",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "klaim voucher #VCH-2026A potongan Rp 50 juta sebelum jam 23.59 malam ini"
+              },
+              {
+                "idx": "42",
+                "entity": "Wawan",
+                "source": "rumah pak wawan d Perumahan Bintaro Jaya Sektor 7 Blok F2 No. 19 Tangerang Selatan",
+                "pred": "rumah pak wawan di Perumahan Bintaro Jaya Sektor 7 Blok F2 No. 19 Tangerang Selatan"
+              },
+              {
+                "idx": "43",
+                "entity": "12.8",
+                "source": "total berat kargo 12.8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834",
+                "pred": "total berat kargo 12,8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834"
+              }
+            ]
+          },
+          "clean_false_edit": {
+            "false_edit_sentence_pct": 10.0,
+            "false_edit_word_pct": 3.52,
+            "edited_sentences": 5,
+            "total_sentences": 50
+          }
+        },
+        "formal": {
+          "n": 100,
+          "chrf": 71.99,
+          "bleu": 60.81,
+          "word_acc": 75.09,
+          "exact_match": 33.0,
+          "entity_fidelity": {
+            "entity_preservation_pct": 93.24,
+            "entity_preservation_verbatim_pct": 89.19,
+            "entities_preserved": 138,
+            "entities_preserved_verbatim": 132,
+            "entities_total": 148,
+            "unexpected_entities_added": 8,
+            "sample_failures": [
+              {
+                "idx": "7",
+                "entity": "JNE88291034",
+                "source": "pesanan #ORD-77419 atas nama Rina Kusuma udah dikirim via JNE88291034",
+                "pred": "pesanan #ORD-77419 atas nama Rina Kusuma telah dikirim via JNE 88291034"
+              },
+              {
+                "idx": "9",
+                "entity": "+62 811-9988-2233",
+                "source": "wa sy d +62 811-9988-2233 kl dokumen kontrak udah ditandatangani",
+                "pred": "Saya mengirimkan dokumen kontrak telah ditandatangani."
+              },
+              {
+                "idx": "14",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5 kg dengan ongkir Rp 42.000, tujuan Jl. Diponegoro No. 17, Bandung 40115."
+              },
+              {
+                "idx": "32",
+                "entity": "28/11/2026",
+                "source": "stok gudang per 28/11/2026 sisa 145 unit d rak B-12 dan 38 unit d rak C-04",
+                "pred": "Stok gudang per 28 November 2026 sisa 145 unit di rak B-12 dan 38 unit di rak C-04."
+              },
+              {
+                "idx": "33",
+                "entity": "18/09/2026",
+                "source": "pajak kendaraan Rp 2.340.000 plat B 1945 KJX jatuh tempo 18/09/2026",
+                "pred": "Pajak kendaraan Rp 2.340.000, plat B 1945 KJX jatuh tempo 18 September 2026."
+              },
+              {
+                "idx": "40",
+                "entity": "Rp 50rb",
+                "source": "klaim voucher #VCH-2026A potongan Rp 50rb sblm jam 23.59 malam ini",
+                "pred": "klaim voucher #VCH-2026A potongan Rp 50 juta sebelum jam 23.59 ini"
+              },
+              {
+                "idx": "42",
+                "entity": "Bintaro Jaya Sektor 7",
+                "source": "rumah pak wawan d Perumahan Bintaro Jaya Sektor 7 Blok F2 No. 19 Tangerang Selatan",
+                "pred": "rumah Pak Wawan di Perumahan Bintaro Jaya, Sektor 7, Blok F2, No. 19, Tangerang Selatan"
+              },
+              {
+                "idx": "42",
+                "entity": "Blok F2 No. 19",
+                "source": "rumah pak wawan d Perumahan Bintaro Jaya Sektor 7 Blok F2 No. 19 Tangerang Selatan",
+                "pred": "rumah Pak Wawan di Perumahan Bintaro Jaya, Sektor 7, Blok F2, No. 19, Tangerang Selatan"
+              },
+              {
+                "idx": "43",
+                "entity": "12.8",
+                "source": "total berat kargo 12.8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834",
+                "pred": "total berat kargo 12,8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB 99102834"
+              },
+              {
+                "idx": "43",
+                "entity": "AWB99102834",
+                "source": "total berat kargo 12.8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB99102834",
+                "pred": "total berat kargo 12,8 kg dimensi 40x30x25 cm tarif Rp 195.000 via AWB 99102834"
+              }
+            ],
+            "sample_verbatim_failures": [
+              {
+                "idx": "3",
+                "entity": "Budi",
+                "source": "hubungi pak budi d nomor 0812-3456-7890 kl kurirnya udah sampe gerbang",
+                "pred": "hubungi pak budi via nomor 0812-3456-7890, karena kurirnya sudah sampai gerbang"
+              },
+              {
+                "idx": "6",
+                "entity": "Rp 350rb",
+                "source": "harga sewa bulanan Rp 4.500.000 blm termasuk listrik Rp 350rb per bulan",
+                "pred": "Harga sewa bulanan Rp 4.500.000 belum termasuk listrik Rp 350 rb per bulan."
+              },
+              {
+                "idx": "7",
+                "entity": "JNE88291034",
+                "source": "pesanan #ORD-77419 atas nama Rina Kusuma udah dikirim via JNE88291034",
+                "pred": "pesanan #ORD-77419 atas nama Rina Kusuma telah dikirim via JNE 88291034"
+              },
+              {
+                "idx": "9",
+                "entity": "+62 811-9988-2233",
+                "source": "wa sy d +62 811-9988-2233 kl dokumen kontrak udah ditandatangani",
+                "pred": "Saya mengirimkan dokumen kontrak telah ditandatangani."
+              },
+              {
+                "idx": "14",
+                "entity": "3.5kg",
+                "source": "paket berat 3.5kg ongkirnya Rp 42.000 tujuan Jl. Diponegoro No. 17 Bandung 40115",
+                "pred": "Paket berat 3,5 kg dengan ongkir Rp 42.000, tujuan Jl. Diponegoro No. 17, Bandung 40115."
+              },
+              {
+                "idx": "19",
+                "entity": "Sri",
+                "source": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri",
+                "pred": "nomor polis asuransi 0049-8812-3310 berlaku s/d 31/12/2027 ya bu sri"
+              },
+              {
+                "idx": "20",
+                "entity": "Rp 25jt",
+                "source": "dp rumah Rp 25jt udah sy transfer ke Mandiri 1330098765432 a.n. Dewi Lestari",
+                "pred": "DP rumah Rp 25 juta sudah saya transfer ke Mandiri 1330098765432, atas nama Dewi Lestari."
+              },
+              {
+                "idx": "28",
+                "entity": "500rb",
+                "source": "token pln 500rb nomor meter 14209981726 udah sy beli jam 08.10 pagi td",
+                "pred": "token PLN 500 rb nomor meter 14209981726 sudah saya beli jam 08.10 pagi td"
+              },
+              {
+                "idx": "32",
+                "entity": "28/11/2026",
+                "source": "stok gudang per 28/11/2026 sisa 145 unit d rak B-12 dan 38 unit d rak C-04",
+                "pred": "Stok gudang per 28 November 2026 sisa 145 unit di rak B-12 dan 38 unit di rak C-04."
+              },
+              {
+                "idx": "33",
+                "entity": "18/09/2026",
+                "source": "pajak kendaraan Rp 2.340.000 plat B 1945 KJX jatuh tempo 18/09/2026",
+                "pred": "Pajak kendaraan Rp 2.340.000, plat B 1945 KJX jatuh tempo 18 September 2026."
+              }
+            ]
+          },
+          "clean_false_edit": {
+            "false_edit_sentence_pct": 38.0,
+            "false_edit_word_pct": 33.92,
+            "edited_sentences": 19,
+            "total_sentences": 50
+          }
+        }
+      }
+    },
+    "elapsed_sec": 100.2
+  }
+}
