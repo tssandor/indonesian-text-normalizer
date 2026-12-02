@@ -17,10 +17,28 @@ import gradio as gr
 
 from normalizer import IndonesianNormalizer
 
-MODEL_PATH = os.environ.get(
-    "MERAH_MODEL_PATH",
-    str(Path(__file__).resolve().parent / "runs" / "v05-mt5-small-pruned" / "onnx_int8"),
-)
+ROOT = Path(__file__).resolve().parent
+DEFAULT_HF_REPO = "tssandor/indonesian-text-normalizer"
+
+
+def _resolve_model_path() -> str:
+    env_path = os.environ.get("MERAH_MODEL_PATH")
+    if env_path:
+        return env_path
+    for cand in (
+        ROOT / "runs" / "v05-mt5-small-pruned" / "onnx_int8",
+        ROOT / "release" / "indonesian-text-normalizer",
+    ):
+        if (
+            (cand / "encoder_model.onnx").is_file()
+            or (cand / "onnx" / "encoder_model.onnx").is_file()
+            or (cand / "model.safetensors").is_file()
+        ):
+            return str(cand)
+    return DEFAULT_HF_REPO
+
+
+MODEL_PATH = _resolve_model_path()
 
 _NORM: IndonesianNormalizer | None = None
 

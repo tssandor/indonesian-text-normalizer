@@ -27,6 +27,14 @@ ROOT = Path(__file__).resolve().parent
 DEFAULT_HF_REPO = "tssandor/indonesian-text-normalizer"
 
 
+def _has_local_weights(cand: Path) -> bool:
+    return (
+        (cand / "encoder_model.onnx").is_file()
+        or (cand / "onnx" / "encoder_model.onnx").is_file()
+        or (cand / "model.safetensors").is_file()
+    )
+
+
 def resolve_default_model() -> str:
     env_path = os.environ.get("MERAH_MODEL_PATH")
     if env_path:
@@ -35,7 +43,7 @@ def resolve_default_model() -> str:
         ROOT / "runs" / "v05-mt5-small-pruned" / "onnx_int8",
         ROOT / "release" / "indonesian-text-normalizer",
     ):
-        if cand.is_dir():
+        if _has_local_weights(cand):
             return str(cand)
     return DEFAULT_HF_REPO
 
